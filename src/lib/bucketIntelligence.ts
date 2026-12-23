@@ -13,6 +13,7 @@ import {
   matchedThemeNames,
   snippetFrom,
 } from "@/lib/reviewTextThemes";
+import { complaintSubjectsForReview, topicRating } from "@/lib/topicComplaints";
 
 export type AnalyticsRange = "week" | "month" | "year" | "all";
 
@@ -532,7 +533,7 @@ function meanRating(ratings: number[]): number | null {
 }
 
 /**
- * Base health from mean 1–5 rating → 0–100, then subtract up to
+ * Base health from mean 1–5 topic rating (see `topicRating`) → 0–100, then subtract up to
  * `LOW_STAR_SHARE_PENALTY_MAX` based on fraction of ≤2★ mentions in bucket.
  */
 export function healthScoreFromRatings(ratings: number[]): number | null {
@@ -680,14 +681,20 @@ export function buildBucketIntelligencePayload(
   const defsActive = BUCKET_DEFINITIONS.filter((d) => activeSet.has(d.id));
   const allIds = defsActive.map((d) => d.id);
 
-  const subjectsByReview = reviews.map((r) => ({
-    r,
-    subjects: new Set(
-      [...subjectBucketsForReview(r.comment, r.aiSummary)].filter((sid) =>
+  /** Each topic gets its own rating: a complaint caps it, whatever the overall stars. */
+  const subjectsByReview = reviews.map((r) => {
+    const complaints = new Set(complaintSubjectsForReview(r.comment, r.aiSummary));
+    const subjects = new Set(
+      [...subjectBucketsForReview(r.comment, r.aiSummary), ...complaints].filter((sid) =>
         activeSet.has(sid)
       )
-    ),
-  }));
+    );
+    return {
+      r,
+      subjects,
+      ratingFor: (sid: SubjectBucketId) => topicRating(r.rating, complaints.has(sid)),
+    };
+  });
 
   const fullCount = new Map<SubjectBucketId, number>();
   const winRatings = new Map<SubjectBucketId, number[]>();
@@ -701,17 +708,17 @@ export function buildBucketIntelligencePayload(
     winExamples.set(id, []);
   }
 
-  for (const { r, subjects } of subjectsByReview) {
+  for (const { r, subjects, ratingFor } of subjectsByReview) {
     for (const sid of subjects) {
       fullCount.set(sid, (fullCount.get(sid) ?? 0) + 1);
     }
     if (inRange(r.reviewTime, windows.windowStart, windowEndExclusive)) {
       for (const sid of subjects) {
-        winRatings.get(sid)!.push(r.rating);
+        winRatings.get(sid)!.push(ratingFor(sid));
         const ex = winExamples.get(sid)!;
         if (ex.length < MAX_BUCKET_EXAMPLES * 4) {
           ex.push({
-            rating: r.rating,
+            rating: ratingFor(sid),
             snippet: snippetFrom(r.comment ?? r.aiSummary ?? "", 140),
           });
         }
@@ -719,7 +726,7 @@ export function buildBucketIntelligencePayload(
     }
     if (inRange(r.reviewTime, windows.priorWindowStart, priorEndExclusive)) {
       for (const sid of subjects) {
-        priorRatings.get(sid)!.push(r.rating);
+        priorRatings.get(sid)!.push(ratingFor(sid));
       }
     }
   }
@@ -783,10 +790,10 @@ export function buildBucketIntelligencePayload(
     const dayEnd = addUtcDays(d, 1);
     for (const def of defsActive) {
       const dayRatings: number[] = [];
-      for (const { r, subjects } of subjectsByReview) {
+      for (const { r, subjects, ratingFor } of subjectsByReview) {
         if (!subjects.has(def.id)) continue;
         if (!inRange(r.reviewTime, dayStart, dayEnd)) continue;
-        dayRatings.push(r.rating);
+        dayRatings.push(ratingFor(def.id));
       }
       const count = dayRatings.length;
       const avgRating = meanRating(dayRatings);
@@ -806,7 +813,7 @@ export function buildBucketIntelligencePayload(
     { title: string; winByBucket: Map<SubjectBucketId, number[]>; fullByBucket: Map<SubjectBucketId, number>; exByBucket: Map<SubjectBucketId, Array<{ rating: number; snippet: string }>> }
   >();
 
-  for (const { r, subjects } of subjectsByReview) {
+  for (const { r, subjects, ratingFor } of subjectsByReview) {
     const title = r.locationTitle;
     if (!locMap.has(r.locationKey)) {
       const fullByBucket = new Map<SubjectBucketId, number>();
@@ -825,11 +832,11 @@ export function buildBucketIntelligencePayload(
     }
     if (inRange(r.reviewTime, windows.windowStart, windowEndExclusive)) {
       for (const sid of subjects) {
-        cell.winByBucket.get(sid)!.push(r.rating);
+        cell.winByBucket.get(sid)!.push(ratingFor(sid));
         const ex = cell.exByBucket.get(sid)!;
         if (ex.length < 12) {
           ex.push({
-            rating: r.rating,
+            rating: ratingFor(sid),
             snippet: snippetFrom(r.comment ?? r.aiSummary ?? "", 120),
           });
         }
