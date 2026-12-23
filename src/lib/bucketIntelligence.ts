@@ -13,7 +13,11 @@ import {
   matchedThemeNames,
   snippetFrom,
 } from "@/lib/reviewTextThemes";
-import { complaintSubjectsForReview, topicRating } from "@/lib/topicComplaints";
+import {
+  complaintSubjectsForReview,
+  praisedSubjectsForReview,
+  topicRating,
+} from "@/lib/topicComplaints";
 
 export type AnalyticsRange = "week" | "month" | "year" | "all";
 
@@ -582,6 +586,8 @@ export function priorityScore(params: {
 }): number {
   const { taggedCountWindow, healthScore, trendMultiplier } = params;
   if (taggedCountWindow === 0 || healthScore == null) return 0;
+  /** Working well: never urgent, however many guests mention it. */
+  if (bandFromHealth(healthScore) === "green") return 0;
   const stress = (100 - healthScore) / 100;
   return Math.round(taggedCountWindow * stress * trendMultiplier * 100) / 100;
 }
@@ -681,18 +687,20 @@ export function buildBucketIntelligencePayload(
   const defsActive = BUCKET_DEFINITIONS.filter((d) => activeSet.has(d.id));
   const allIds = defsActive.map((d) => d.id);
 
-  /** Each topic gets its own rating: a complaint caps it, whatever the overall stars. */
+  /** Each topic gets its own rating: a complaint caps it, praise lifts it. */
   const subjectsByReview = reviews.map((r) => {
     const complaints = new Set(complaintSubjectsForReview(r.comment, r.aiSummary));
+    const praised = new Set(praisedSubjectsForReview(r.comment, r.aiSummary));
     const subjects = new Set(
-      [...subjectBucketsForReview(r.comment, r.aiSummary), ...complaints].filter((sid) =>
+      [...subjectBucketsForReview(r.comment, r.aiSummary), ...complaints, ...praised].filter((sid) =>
         activeSet.has(sid)
       )
     );
     return {
       r,
       subjects,
-      ratingFor: (sid: SubjectBucketId) => topicRating(r.rating, complaints.has(sid)),
+      ratingFor: (sid: SubjectBucketId) => 
+        topicRating(r.rating, complaints.has(sid), praised.has(sid)),
     };
   });
 

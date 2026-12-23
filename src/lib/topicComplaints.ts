@@ -15,6 +15,9 @@ import { isKeywordMatchNegated } from "@/lib/reviewTextThemes";
 /** A complained-about topic counts as at most this many stars. */
 export const COMPLAINT_RATING_CAP = 2;
 
+/** A topic the guest clearly praises, and does not complain about, counts as at least this. */
+export const PRAISE_RATING_FLOOR = 4;
+
 /** Phrases that contain a complaint word but are not complaints. Blanked first. */
 const HARMLESS_PHRASES: RegExp[] = [
   /\b(?:can(?:'|no)?t|cannot|could(?:n't| not)) (?:wait|go wrong|fault|complain)\b/g,
@@ -108,6 +111,9 @@ const GENERAL_NEGATIVE =
 const NEGATED_POSITIVE =
   /\b(?:not|never|hardly|barely|wasn't|weren't|isn't|aren't|wasnt|werent|isnt|arent|didn't|doesn't)(?: (?:very|so|that|really|quite|too|even|at all|as|the|up|feel|seem|look|taste))* (?:good|great|fresh|clean|hot|crisp|crispy|warm|friendly|helpful|attentive|polite|fast|quick|tasty|best|nice|cooked|to the mark|happy)\b/g;
 
+const PRAISE =
+  /\b(?:amazing|awesome|excellent|fantastic|superb|outstanding|delicious|yummy|tasty|perfect|lovely|loved?|best|great|wonderful|brilliant|fab|fabulous|friendly|helpful|polite|spotless|good)\b/g;
+
 function clausesOf(text: string): string[] {
   return text
     .split(/[.,;!?:\n()]+|\s[-–—]+\s|\b(?:but|however|though|although|whereas|yet|except|only thing)\b/)
@@ -153,7 +159,25 @@ export function complaintSubjectsForReview(
   return SUBJECT_IDS.filter((id) => found.has(id));
 }
 
-/** The rating this review contributes to one topic. */
-export function topicRating(rating: number, complained: boolean): number {
-  return complained ? Math.min(rating, COMPLAINT_RATING_CAP) : rating;
+/** Topics this review clearly praises, leaving out any it also complains about. */
+export function praisedSubjectsForReview(
+  comment: string | null,
+  aiSummary: string | null
+): SubjectBucketId[] {
+  const text = (comment?.trim() ? comment : aiSummary ?? "").toLowerCase().replace(/[’‘]/g, "'");
+  const complaints = new Set(complaintSubjectsForReview(comment, aiSummary));
+  const found = new Set<SubjectBucketId>();
+  for (const clause of clausesOf(text)) {
+    if (!hasLiveMatch(clause, PRAISE)) continue;
+    /** "could have been great", "used to be good", "expected better": not praise. */
+    if (/\b(?:could|should|would|used to|expected|supposed|hoped)\b/.test(clause)) continue;
+    for (const { id, topic } of COMPILED) if (topic.test(clause)) found.add(id);
+  }
+  return SUBJECT_IDS.filter((id) => found.has(id) && !complaints.has(id));
+}
+
+/** The rating this review contributes to one topic. A complaint wins over praise. */
+export function topicRating(rating: number, complained: boolean, praised = false): number {
+  if (complained) return Math.min(rating, COMPLAINT_RATING_CAP);
+  return praised ? Math.max(rating, PRAISE_RATING_FLOOR) : rating;
 }
