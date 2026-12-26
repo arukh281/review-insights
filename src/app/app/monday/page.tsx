@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BandChip, Change, Empty, MarkedText } from "@/components/ui";
+import { Change, Empty, MarkedText, Score } from "@/components/ui";
 import { fromDayKey, shortDate, addDays, dayKey } from "@/lib/dates";
 import { FIRST_STEP } from "@/lib/insights";
 import { getWeekly, listWeeks, type WeeklyItem } from "@/lib/weekly";
@@ -27,12 +27,6 @@ const weekName = (monday: string) =>
 
 const stars = (n: number | null) => (n === null ? "–" : n.toFixed(1));
 
-function compare(now: number | null, before: number | null) {
-  if (now === null || before === null) return "stars";
-  const d = now - before;
-  return Math.abs(d) < 0.05 ? "same as the week before" : `${d > 0 ? "up" : "down"} ${Math.abs(d).toFixed(1)} on the week before`;
-}
-
 function Fix({ item }: { item: WeeklyItem }) {
   const e = item.evidence;
   return (
@@ -40,16 +34,14 @@ function Fix({ item }: { item: WeeklyItem }) {
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <h3 className="text-xl print:text-[12.5pt]">{item.label}</h3>
         <Link href={`/app/outlets/${item.outletId}`} className="mr-auto text-soft">{item.brandName}, {item.outletName}</Link>
-        <Change value={item.change} />
-        <BandChip band={item.band} />
-        <b className="text-xl tabular-nums print:text-[12.5pt]">{item.score}</b>
+        <Score score={item.score} band={item.band} />
       </div>
       {e && (
         <blockquote className="mt-2 leading-relaxed print:mt-1 print:leading-snug">
           <MarkedText text={excerpt(e.text, e.quote, 150)} topics={[{ quote: e.quote, kind: "complaint" }]} />
         </blockquote>
       )}
-      <p className="mt-2 print:mt-1"><b>A first step:</b> {FIRST_STEP[item.topic]}</p>
+      <p className="mt-2 print:mt-1"><b>Try this:</b> {FIRST_STEP[item.topic]}</p>
     </li>
   );
 }
@@ -62,14 +54,12 @@ export default async function Monday({ searchParams }: { searchParams: Promise<R
   const earlier = weeks.filter((w) => w !== report?.key);
 
   const others = earlier.length > 0 && (
-    <nav aria-label="Other weeks" className="no-print mt-10 border-t border-line pt-5">
-      <h2 className="h-section mb-2">Other weeks</h2>
-      <ul className="flex flex-wrap gap-2">
-        {earlier.map((w) => (
-          <li key={w}><Link href={`/app/monday?week=${w}`} className="btn btn-line">{weekName(w)}</Link></li>
-        ))}
+    <details className="fold no-print border-y border-line">
+      <summary className="font-bold">Other weeks</summary>
+      <ul className="pb-4">
+        {earlier.map((w) => <li key={w}><Link href={`/app/monday?week=${w}`} className="link inline-flex min-h-11 items-center">{weekName(w)}</Link></li>)}
       </ul>
-    </nav>
+    </details>
   );
 
   if (!report || (report.page.week.reviews === 0 && report.page.fixes.length === 0)) {
@@ -86,38 +76,22 @@ export default async function Monday({ searchParams }: { searchParams: Promise<R
 
   const { page } = report;
   return (
-    <div className="mx-auto max-w-[820px] print:max-w-none">
+    <div className="max-w-[760px] print:max-w-none">
       <style>{PRINT_CSS}</style>
       <header className="mb-5 flex flex-wrap items-end justify-between gap-4 print:mb-3">
         <div>
-          <h1 className="h-page print:text-[18pt]">Monday page</h1>
+          <h1 className="h-page print:text-[18pt]">Monday</h1>
           <p className="text-soft">{shortDate(fromDayKey(page.from))} to {shortDate(fromDayKey(page.to))}</p>
         </div>
         <PrintButton />
       </header>
 
-      <p className="max-w-[38ch] text-[clamp(1.4rem,1.1rem+1.4vw,2rem)] font-extrabold leading-tight tracking-[-0.02em] print:max-w-none print:text-[15pt]">
+      <p className="max-w-[38ch] text-xl font-bold leading-snug sm:text-2xl tracking-[-0.02em] print:max-w-none print:text-[15pt]">
         {page.intro}
       </p>
 
-      <dl className="my-6 grid grid-cols-2 gap-4 border-y border-line py-4 sm:grid-cols-4 print:my-3 print:py-2">
-        {[
-          { label: "Reviews", value: page.week.reviews.toLocaleString("en-IN"), note: "this week" },
-          { label: "Average", value: stars(page.week.average), note: compare(page.week.average, page.week.averageBefore) },
-          { label: "Happy guests", value: String(page.week.happy), note: "gave 4 or 5 stars" },
-          { label: "Unhappy guests", value: String(page.week.unhappy), note: "gave 1 or 2 stars" },
-        ].map((s) => (
-          <div key={s.label}>
-            <dt className="text-sm text-soft">{s.label}</dt>
-            <dd className="text-3xl font-black tabular-nums print:text-[18pt]">{s.value}</dd>
-            <dd className="text-sm text-soft">{s.note}</dd>
-          </div>
-        ))}
-      </dl>
-
-      <section>
-        <h2 className="h-section">Fix first</h2>
-        <p className="mb-2 text-sm text-soft print:mb-1">Based on the last 30 days.</p>
+      <section className="mt-9 print:mt-4">
+        <h2 className="h-section mb-2">Fix first</h2>
         {page.fixes.length === 0 ? (
           <p>Nothing needs fixing right now.</p>
         ) : (
@@ -125,57 +99,36 @@ export default async function Monday({ searchParams }: { searchParams: Promise<R
         )}
       </section>
 
-      <div className="mt-5 grid gap-6 border-t-2 border-ink pt-4 sm:grid-cols-2 print:mt-2 print:gap-4 print:pt-2">
-        <section>
-          <h2 className="h-section mb-1">Getting better</h2>
-          {page.improved.length === 0 ? (
-            <p className="text-soft">No clear gains yet.</p>
-          ) : (
-            <ul className="grid gap-1.5">
-              {page.improved.map((i) => (
-                <li key={i.outletId + i.topic}>
-                  <b>{i.label}</b> at {i.brandName}, {i.outletName}: <Change value={i.change} />
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-        <section>
-          <h2 className="h-section mb-1">Best outlet</h2>
-          {page.best ? (
-            <p><b>{page.best.brandName}, {page.best.outletName}</b> scores {page.best.score} from {page.best.reviews} reviews in 30 days.</p>
-          ) : (
-            <p className="text-soft">No outlet is scoring 70 or more yet.</p>
-          )}
-        </section>
-      </div>
-
-      {page.brands.length > 1 && (
-        <section className="mt-6 break-inside-avoid print:mt-3">
-          <h2 className="h-section mb-2 print:mb-1">Brands this week</h2>
-          <ul className="grid gap-3 sm:grid-cols-[repeat(auto-fit,minmax(160px,1fr))]">
-            {page.brands.map((b) => (
-              <li key={b.id} className="border-t border-line pt-2">
-                <b className="block">{b.name}</b>
-                <span className="text-2xl font-black tabular-nums print:text-[15pt]">{stars(b.average)}</span>{" "}
-                <span className="text-sm text-soft">stars from {b.reviews} {b.reviews === 1 ? "review" : "reviews"}</span>
-                <span className="block text-sm text-soft">{b.average === null ? "" : compare(b.average, b.averageBefore)}</span>
-              </li>
+      {page.improved.length > 0 && (
+        <section className="mt-7 print:mt-3">
+          <h2 className="h-section mb-2">Getting better</h2>
+          <ul className="grid gap-1.5">
+            {page.improved.map((i) => (
+              <li key={i.outletId + i.topic}>{i.label} at {i.brandName}, {i.outletName}. <Change value={i.change} /></li>
             ))}
           </ul>
         </section>
       )}
 
-      <p className="mt-6 border-t border-line pt-3 print:mt-3 print:pt-2">
-        {page.heldReplies === 0 ? (
-          "No replies are being held for you."
-        ) : (
-          <>
-            <b className="text-fix">{page.heldReplies} serious {page.heldReplies === 1 ? "review is" : "reviews are"} waiting for your reply.</b>{" "}
-            <Link href="/app/reviews?view=held" className="link no-print">Read them</Link>
-          </>
-        )}
-      </p>
+      {page.heldReplies > 0 && (
+        <p className="mt-7 font-bold print:mt-3">
+          {page.heldReplies} serious {page.heldReplies === 1 ? "review is" : "reviews are"} waiting for a reply.{" "}
+          <Link href="/app/reviews?days=365" className="link no-print">Read</Link>
+        </p>
+      )}
+
+      {page.brands.length > 1 && (
+        <details className="fold no-print mt-8 border-t border-line">
+          <summary className="font-bold">Stars by brand</summary>
+          <ul className="pb-4">
+            {page.brands.map((b) => (
+              <li key={b.id} className="flex min-h-12 items-center justify-between gap-4 border-t border-line first:border-t-0">
+                {b.name}<span><b>{stars(b.average)}</b> <span className="text-sm text-soft">from {b.reviews}</span></span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       {others}
     </div>
   );

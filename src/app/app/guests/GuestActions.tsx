@@ -58,8 +58,8 @@ export function GuestActions({ id, who }: { id: string; who: string }) {
               {busy ? "Loading..." : "Show number"}
             </button>
           )}
-          <button type="button" className="btn btn-red" disabled={busy} onClick={() => setAsking(true)}>
-            Delete guest
+          <button type="button" className="min-h-11 px-3 font-bold text-fix underline underline-offset-4" disabled={busy} onClick={() => setAsking(true)}>
+            Delete
           </button>
         </div>
       )}

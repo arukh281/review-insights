@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BandChip, Change, Empty, MarkedText, PageHead, RangeTabs, Stars } from "@/components/ui";
+import { Picks } from "@/components/Picks";
+import { Change, Empty, MarkedText, PageHead, Score } from "@/components/ui";
 import { TrendChart } from "@/components/TrendChart";
-import { shortDate } from "@/lib/dates";
 import { FIRST_STEP, getOverview, parseDays, type TopicScore } from "@/lib/insights";
 import { getWorkspace } from "@/lib/workspace";
 import { excerpt } from "../excerpt";
@@ -41,87 +41,57 @@ export default async function OutletPage({ params, searchParams }: Props) {
     : undefined;
   const learnFrom = best && weakest && best.score - (weakest.score ?? 0) >= 10 ? best : null;
 
+  const scored = topics.filter((t) => t.band !== "none");
+  const few = topics.filter((t) => t.band === "none").map((t) => t.label.toLowerCase());
+
   return (
-    <>
-      <Link href={`/app/outlets?days=${days}`} className="link mb-3 inline-flex min-h-11 items-center">All outlets</Link>
-      <PageHead title={outlet.name} side={<RangeTabs path={`/app/outlets/${outlet.id}`} current={{ days: sp.days }} days={days} />}>
-        {outlet.brandName}
-      </PageHead>
+    <div className="max-w-[760px]">
+      <Link href={`/app/outlets?days=${days}`} className="link mb-2 inline-flex min-h-11 items-center">All outlets</Link>
+      <PageHead title={outlet.name} side={<Picks days={days} />}>{outlet.brandName}</PageHead>
 
       {totals.reviews === 0 ? (
-        <Empty title="No reviews in this time">Try a longer time range.</Empty>
+        <Empty title="No reviews in this time">Try a longer time.</Empty>
       ) : (
         <>
-          <dl className="mb-9 grid grid-cols-2 gap-x-6 gap-y-6 border-y border-line py-6 md:grid-cols-4">
-            <div>
-              <dt className="text-sm text-soft">Score</dt>
-              <dd className="text-3xl font-black tabular-nums">{totals.band === "none" ? "–" : totals.score}<span className="text-base font-bold"> / 100</span></dd>
-              <dd>{totals.band === "none" ? <span className="text-sm text-soft">Too few reviews</span> : <Change value={totals.change} />}</dd>
-            </div>
-            <div>
-              <dt className="text-sm text-soft">Reviews</dt>
-              <dd className="text-3xl font-black tabular-nums">{totals.reviews.toLocaleString("en-IN")}</dd>
-              <dd className="text-sm text-soft">in {days} days</dd>
-            </div>
-            <div>
-              <dt className="text-sm text-soft">Average</dt>
-              <dd className="text-3xl font-black tabular-nums">{totals.average?.toFixed(1)}</dd>
-              <dd className="text-sm text-soft">stars</dd>
-            </div>
-            <div>
-              <dt className="text-sm text-soft">Happy guests</dt>
-              <dd className="text-3xl font-black tabular-nums">{Math.round((totals.happy / totals.reviews) * 100)}%</dd>
-              <dd className="text-sm text-soft">gave 4 or 5 stars</dd>
-            </div>
-          </dl>
+          <p className="mb-8 flex flex-wrap items-baseline gap-x-4">
+            {totals.band !== "none" && <span className="text-5xl font-black tracking-[-0.04em] tabular-nums">{totals.score}<span className="text-lg font-bold tracking-normal"> / 100</span></span>}
+            <span className="text-soft">{totals.reviews.toLocaleString("en-IN")} {totals.reviews === 1 ? "review" : "reviews"}, {totals.average?.toFixed(1)} stars</span>
+          </p>
 
-          {learnFrom && weakest && (
-            <p className="mb-9 rounded-[14px] bg-yellow px-5 py-4 text-lg font-bold">
-              <Link href={`/app/outlets/${learnFrom.id}?days=${days}`} className="underline underline-offset-4">{learnFrom.name}</Link>{" "}
-              scores {learnFrom.score} on {weakest.label.toLowerCase()}. Ask them what they do.
-            </p>
-          )}
-
-          <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[1.15fr_1fr] lg:items-start">
-            <section>
-              <h2 className="h-section mb-2">Every topic, most urgent first</h2>
-              <ul>
-                {topics.map((t) => (
-                  <li key={t.id} className="border-t border-line py-5">
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                      <h3 className="mr-auto text-xl">{t.label}</h3>
-                      <Change value={t.change} />
-                      <BandChip band={t.band} />
-                      {t.band !== "none" && <b className="w-8 text-right text-xl tabular-nums">{t.score}</b>}
-                    </div>
-                    <p className="text-sm text-soft">
-                      {t.mentions === 0
-                        ? "No mentions"
-                        : `${t.complaints} ${t.complaints === 1 ? "complaint" : "complaints"} of ${t.mentions} ${t.mentions === 1 ? "mention" : "mentions"}`}
+          <div className="border-b border-line">
+            {scored.map((t, i) => (
+              <details key={t.id} open={i === 0} className="fold border-t border-line">
+                <summary>
+                  <h2 className="flex-1 text-xl">{t.label}</h2>
+                  <Score score={t.score} band={t.band} />
+                </summary>
+                <div className="grid gap-4 pb-7 pt-1">
+                  <p className="text-soft">
+                    {t.complaints} of {t.mentions} guests who mentioned it complained. <Change value={t.change} />
+                  </p>
+                  {t.evidence.slice(0, 2).map((e) => (
+                    <blockquote key={e.key} className="leading-relaxed">
+                      <MarkedText text={excerpt(e.text, e.quote, 220)} topics={[{ quote: e.quote, kind: t.band === "good" ? "praise" : "complaint" }]} />
+                    </blockquote>
+                  ))}
+                  {t.band !== "good" && <p><b>Try this:</b> {FIRST_STEP[t.id]}</p>}
+                  {learnFrom && weakest?.id === t.id && (
+                    <p>
+                      <Link href={`/app/outlets/${learnFrom.id}?days=${days}`} className="link">{learnFrom.name}</Link> scores {learnFrom.score} here. Ask them what they do.
                     </p>
-                    {t.evidence.slice(0, 2).map((e) => (
-                      <blockquote key={e.key} className="mt-3 leading-relaxed">
-                        <p><MarkedText text={excerpt(e.text, e.quote, 220)} topics={[{ quote: e.quote, kind: t.band === "good" ? "praise" : "complaint" }]} /></p>
-                        <footer className="mt-1 flex items-center gap-2 text-sm text-soft"><Stars value={e.rating} size={14} />{shortDate(e.time)}</footer>
-                      </blockquote>
-                    ))}
-                    {(t.band === "fix" || t.band === "watch") && <p className="mt-3"><b>A first step:</b> {FIRST_STEP[t.id]}</p>}
-                    {t.mentions > 0 && (
-                      <Link href={`/app/reviews?outlet=${outlet.id}&topic=${t.id}&days=${days}`} className="link mt-1 inline-flex min-h-11 items-center">
-                        Read the {t.label.toLowerCase()} reviews
-                      </Link>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </section>
-            <section className="lg:sticky lg:top-6">
-              <h2 className="h-section mb-3">Average stars</h2>
-              <TrendChart points={data.trend} />
-            </section>
+                  )}
+                  <Link href={`/app/reviews?view=all&outlet=${outlet.id}&topic=${t.id}&days=${days}`} className="btn btn-line justify-self-start">Read all {t.mentions}</Link>
+                </div>
+              </details>
+            ))}
+            <details className="fold border-t border-line">
+              <summary><h2 className="flex-1 text-xl">Stars over time</h2></summary>
+              <div className="pb-7 pt-2"><TrendChart points={data.trend} /></div>
+            </details>
           </div>
+          {few.length > 0 && <p className="mt-4 text-sm text-soft">Too few reviews to score {few.join(", ")}.</p>}
         </>
       )}
-    </>
+    </div>
   );
 }

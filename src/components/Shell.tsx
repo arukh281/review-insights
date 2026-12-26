@@ -83,7 +83,7 @@ export function Shell({ who, isDemo, held, children }: { who: string; isDemo: bo
       <div className="min-w-0">
         {isDemo && (
           <p className="no-print bg-ink px-4 py-2 text-center text-sm text-white">
-            Demo with made-up brands and reviews. It resets every day, and nothing is sent to Google.
+            Demo. The reviews are made up.
           </p>
         )}
         <main id="main" className="mx-auto max-w-[1180px] px-4 pb-28 pt-7 sm:px-8 lg:pb-16 lg:pt-10">{children}</main>

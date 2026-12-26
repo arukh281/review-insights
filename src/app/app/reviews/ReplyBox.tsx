@@ -13,16 +13,21 @@ type Props = {
   posted: string;
   postedOn: string | null;
   who: string;
+  /** The first review in the list shows its reply, so there is one thing to do. */
+  first: boolean;
 };
 type Job = "post" | "save" | "write" | "skip";
 
-export function ReplyBox({ reviewKey, source, state, draft, posted, postedOn, who }: Props) {
+export function ReplyBox({ reviewKey, source, state, draft, posted, postedOn, who, first }: Props) {
   const id = useId();
   const announce = useAnnounce();
   const [text, setText] = useState(draft);
   const [note, setNote] = useState<{ ok: boolean; message: string } | null>(null);
   const [job, setJob] = useState<Job | null>(null);
   const [busy, start] = useTransition();
+  const [toggled, setOpen] = useState<boolean | null>(null);
+  const [editing, setEditing] = useState(false);
+  const open = toggled ?? first;
 
   function run(next: Job, action: () => Promise<ActionResult>) {
     setJob(next);
@@ -46,47 +51,64 @@ export function ReplyBox({ reviewKey, source, state, draft, posted, postedOn, wh
     </p>
   );
 
-  if (state === "posted") {
+  const quiet = "mt-2 min-h-11 font-bold underline decoration-2 underline-offset-4 decoration-yellow-deep hover:decoration-ink disabled:opacity-50";
+
+  if (state === "none" || state === "skipped") {
     return (
-      <div className="border-l-4 border-line pl-4">
-        <p className="text-sm font-bold text-soft">
-          {source === "google" ? "Your reply" : "Answered"}
-          {postedOn ? `, ${postedOn}` : ""}
-        </p>
-        <p className="mt-1 whitespace-pre-line break-words">{posted}</p>
+      <div>
+        <button type="button" className={quiet} disabled={busy} onClick={() => run("write", () => redraftReply(reviewKey))}>
+          {busy ? "Writing..." : "Write a reply"}
+        </button>
         {status}
       </div>
     );
   }
 
-  if (state === "none" || state === "skipped") {
+  if (!open) {
     return (
       <div>
-        <div className="flex flex-wrap items-center gap-3">
-          {state === "skipped" && <p className="font-bold text-soft">No reply needed</p>}
-          <button type="button" className="btn btn-line" disabled={busy} onClick={() => run("write", () => redraftReply(reviewKey))}>
-            {busy ? "Writing..." : "Write a draft"}
-          </button>
-        </div>
+        <button type="button" className={quiet} aria-expanded={false} onClick={() => setOpen(true)}>
+          {state === "posted" ? "See your reply" : "Reply"}
+          <span className="sr-only"> to {who}</span>
+        </button>
         {status}
+      </div>
+    );
+  }
+
+  if (state === "posted") {
+    return (
+      <div className="mt-4 rounded-[12px] bg-wash p-4">
+        <p className="whitespace-pre-line break-words">{posted}</p>
+        {postedOn && <p className="mt-1 text-sm text-soft">{postedOn}</p>}
       </div>
     );
   }
 
   const changed = text.trim() !== draft.trim();
+  const post = (
+    <button type="button" className="btn btn-ink" disabled={busy} onClick={() => run("post", () => approveReply(reviewKey, text))}>
+      {busy && job === "post" ? "Sending..." : source === "google" ? "Post reply" : "Mark as answered"}
+    </button>
+  );
+  if (!editing) {
+    return (
+      <div className="mt-4 rounded-[12px] bg-wash p-4">
+        <p className="whitespace-pre-line break-words"><span className="sr-only">Your reply to {who}: </span>{text}</p>
+        <div className="mt-3 flex items-center gap-5">
+          {post}
+          <button type="button" className="min-h-11 font-bold underline underline-offset-4" disabled={busy} onClick={() => setEditing(true)}>Change</button>
+        </div>
+        {status}
+      </div>
+    );
+  }
   return (
-    <div>
-      <label htmlFor={id} className="label">
-        Your reply<span className="sr-only"> to {who}</span>
-      </label>
-      {state === "held" && (
-        <p id={`${id}-held`} className="mb-2 rounded-[10px] bg-fix-wash px-3 py-2 text-sm font-bold text-fix">
-          This reply is held until you read it. It will not be sent on its own.
-        </p>
-      )}
+    <div className="mt-4 rounded-[12px] bg-wash p-4">
+      <label htmlFor={id} className="sr-only">Your reply to {who}</label>
       <textarea
         id={id}
-        aria-describedby={state === "held" ? `${id}-held` : undefined}
+        autoFocus
         className="field block min-h-28 [field-sizing:content]"
         maxLength={4000}
         value={text}
@@ -96,20 +118,18 @@ export function ReplyBox({ reviewKey, source, state, draft, posted, postedOn, wh
           setNote(null);
         }}
       />
-      <div className="mt-3 flex flex-wrap gap-2 [&>.btn]:px-3.5">
-        <button type="button" className="btn btn-ink" disabled={busy} onClick={() => run("post", () => approveReply(reviewKey, text))}>
-          {busy && job === "post" ? "Sending..." : source === "google" ? "Post on Google" : "Mark as answered"}
-        </button>
+      <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-1">
+        {post}
         {changed && (
-          <button type="button" className="btn btn-line" disabled={busy} onClick={() => run("save", () => saveDraft(reviewKey, text))}>
-            {busy && job === "save" ? "Saving..." : "Save draft"}
+          <button type="button" className="min-h-11 font-bold underline underline-offset-4" disabled={busy} onClick={() => run("save", () => saveDraft(reviewKey, text))}>
+            {busy && job === "save" ? "Saving..." : "Save for later"}
           </button>
         )}
-        <button type="button" className="btn btn-line" disabled={busy} onClick={() => run("write", () => redraftReply(reviewKey))}>
-          {busy && job === "write" ? "Writing..." : "Write a new draft"}
+        <button type="button" className="min-h-11 font-bold underline underline-offset-4" disabled={busy} onClick={() => run("write", () => redraftReply(reviewKey))}>
+          {busy && job === "write" ? "Writing..." : "Write another"}
         </button>
-        <button type="button" className="btn btn-line" disabled={busy} onClick={() => run("skip", () => skipReply(reviewKey))}>
-          No reply needed
+        <button type="button" className="min-h-11 font-bold underline underline-offset-4" disabled={busy} onClick={() => run("skip", () => skipReply(reviewKey))}>
+          No reply
         </button>
       </div>
       {status}

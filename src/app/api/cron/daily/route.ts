@@ -41,7 +41,7 @@ export async function GET(req: NextRequest) {
       if (sync.error) {
         await prisma.alert.upsert({
           where: { dedupeKey: `sync:${id}:${day}` },
-          create: { ownerId: id, kind: "sync", title: "Google sync needs a look", body: sync.error, href: "/app/settings#google", dedupeKey: `sync:${id}:${day}` },
+          create: { ownerId: id, kind: "sync", title: "Google sync needs a look", body: sync.error, href: "/app/settings?s=google", dedupeKey: `sync:${id}:${day}` },
           update: {},
         });
       }

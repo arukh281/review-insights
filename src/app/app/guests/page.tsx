@@ -10,40 +10,33 @@ import { GuestActions } from "./GuestActions";
 
 type Search = Promise<Record<string, string | string[] | undefined>>;
 
-function Guest({ g }: { g: GuestRow }) {
+function Guest({ g, open }: { g: GuestRow; open: boolean }) {
   const who = g.name || "Guest";
   return (
-    <li className="grid gap-x-10 gap-y-5 border-t border-line py-7 lg:grid-cols-[1fr_1.4fr]">
-      <div className="min-w-0">
-        <h2 className="h-section break-words">{who}</h2>
-        <p className="mt-1 text-soft">
-          {g.brandName}, ending <span className="tabular-nums">{g.phoneLast4}</span>
-        </p>
-        <p className="font-bold">
-          {g.visits.length} {g.visits.length === 1 ? "visit" : "visits"}
-        </p>
-        {g.slipping && <p className="mt-2 inline-block rounded-[8px] bg-fix px-3 py-1 font-bold text-white">Less happy than last time</p>}
-        <GuestActions id={g.id} who={who} />
-      </div>
-      <ol className="min-w-0 border-l-2 border-line" aria-label={`Visits by ${who}, oldest first`}>
-        {[...g.visits].reverse().map((v) => (
-          <li key={v.key} className="relative pb-5 pl-5 last:pb-0">
-            <span aria-hidden className="absolute -left-[6px] top-[7px] size-2.5 rounded-full bg-ink" />
-            <p className="flex flex-wrap items-center gap-x-3">
-              <Stars value={v.rating} />
-              <span className="text-sm text-soft">
-                <time dateTime={v.time.toISOString()}>{shortDate(v.time)}</time>
-                {v.outletName && `, ${v.outletName}`}
-              </span>
-            </p>
-            {v.text ? (
-              <p className="mt-1 line-clamp-2 break-words">{readableText(v.text)}</p>
-            ) : (
-              <p className="mt-1 text-soft">Stars only, no words.</p>
-            )}
-          </li>
-        ))}
-      </ol>
+    <li className="border-t border-line">
+      <details className="fold" open={open}>
+        <summary className="py-3">
+          <span className="min-w-0 flex-1">
+            <b className="block break-words text-lg leading-snug">{who}</b>
+            <span className="text-sm text-soft">{g.visits.length} {g.visits.length === 1 ? "visit" : "visits"} to {g.brandName}</span>
+          </span>
+          {g.slipping && <span className="text-sm font-bold text-fix">Less happy now</span>}
+        </summary>
+        <div className="pb-7 pt-1">
+          <ol className="grid gap-4" aria-label={`Visits by ${who}, newest first`}>
+            {g.visits.map((v) => (
+              <li key={v.key}>
+                <p className="break-words">{v.text ? readableText(v.text) : <span className="text-soft">Stars only, no words.</span>}</p>
+                <p className="mt-1 flex flex-wrap items-center gap-x-3 text-sm text-soft">
+                  <Stars value={v.rating} size={14} />
+                  <span><time dateTime={v.time.toISOString()}>{shortDate(v.time)}</time>{v.outletName && `, ${v.outletName}`}</span>
+                </p>
+              </li>
+            ))}
+          </ol>
+          <GuestActions id={g.id} who={who} />
+        </div>
+      </details>
     </li>
   );
 }
@@ -56,15 +49,16 @@ export default async function Guests({ searchParams }: { searchParams: Search })
 
   return (
     <Announce>
+      <div className="max-w-[760px]">
       <PageHead title="Guests">
-        Guests who left a number on your QR form. Google keeps one review per person. Here every visit is kept.
+        People who left a number on your QR form.
       </PageHead>
 
       {(q || guests.length > 0) && (
         <Form key={q ?? ""} action="/app/guests" role="search" className="mb-7 max-w-xl">
-          <label htmlFor="guest-q" className="label">Name, last 4 digits or full number</label>
+          <label htmlFor="guest-q" className="sr-only">Name or phone number</label>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <input id="guest-q" name="q" type="search" maxLength={80} defaultValue={q ?? ""} className="field min-w-0 flex-1" />
+            <input id="guest-q" name="q" placeholder="Name or phone number" type="search" maxLength={80} defaultValue={q ?? ""} className="field min-w-0 flex-1" />
             <button type="submit" className="btn btn-ink">Search</button>
             {q && <Link href="/app/guests" className="link inline-flex min-h-11 items-center">Clear</Link>}
           </div>
@@ -73,7 +67,7 @@ export default async function Guests({ searchParams }: { searchParams: Search })
 
       {guests.length > 0 ? (
         <ul className="border-b border-line">
-          {guests.map((g) => <Guest key={g.id} g={g} />)}
+          {guests.map((g) => <Guest key={g.id} g={g} open={guests.length === 1} />)}
         </ul>
       ) : q ? (
         <Empty title="No guest matches that">
@@ -82,9 +76,10 @@ export default async function Guests({ searchParams }: { searchParams: Search })
       ) : (
         <Empty title="No guests yet">
           <p>Guests appear here when someone leaves a phone number on your QR form.</p>
-          <Link href="/app/settings#qr" className="btn btn-ink mt-6">Get your QR code</Link>
+          <Link href="/app/settings?s=qr" className="btn btn-ink mt-6">Get your QR code</Link>
         </Empty>
       )}
+      </div>
     </Announce>
   );
 }

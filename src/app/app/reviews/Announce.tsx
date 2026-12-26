@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 
 const Ctx = createContext<(message: string) => void>(() => {});
 export const useAnnounce = () => useContext(Ctx);
@@ -8,6 +8,11 @@ export const useAnnounce = () => useContext(Ctx);
 /** A message that stays on screen after the row that caused it has left the list. */
 export function Announce({ children }: { children: ReactNode }) {
   const [message, setMessage] = useState("");
+  useEffect(() => {
+    if (!message) return;
+    const timer = setTimeout(() => setMessage(""), 6000);
+    return () => clearTimeout(timer);
+  }, [message]);
   return (
     <Ctx.Provider value={setMessage}>
       {children}

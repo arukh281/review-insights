@@ -1,12 +1,12 @@
 /** Shared building blocks. No state in here, so server and client pages can both use them. */
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { BAND_LABEL, RANGES, type Band } from "@/lib/insightLabels";
+import { BAND_LABEL, type Band } from "@/lib/insightLabels";
 import type { TopicTag } from "@/lib/topics";
 
 export function PageHead({ title, children, side }: { title: ReactNode; children?: ReactNode; side?: ReactNode }) {
   return (
-    <header className="mb-7 flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <header className="mb-7 flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
       <div>
         <h1 className="h-page">{title}</h1>
         {children && <p className="mt-2 max-w-[60ch] text-soft">{children}</p>}
@@ -22,15 +22,19 @@ const BAND_CLASS: Record<Band, string> = {
   good: "bg-good-wash text-good",
   none: "bg-wash text-soft",
 };
-export const bandText: Record<Band, string> = { fix: "text-fix", watch: "text-watch", good: "text-good", none: "text-soft" };
-export const bandWash = BAND_CLASS;
 
-export function BandChip({ band }: { band: Band }) {
-  return <span className={`chip ${BAND_CLASS[band]}`}>{BAND_LABEL[band]}</span>;
+/** The number carries the meaning, the colour helps, and the words are there for screen readers. */
+export function Score({ score, band }: { score: number | null; band: Band }) {
+  if (band === "none") return <span className="inline-block w-12 text-center text-soft" title={BAND_LABEL.none}><span aria-hidden>–</span><span className="sr-only">{BAND_LABEL.none}</span></span>;
+  return (
+    <span className={`inline-block w-12 shrink-0 rounded-[8px] py-1 text-center font-extrabold tabular-nums ${BAND_CLASS[band]}`} title={BAND_LABEL[band]}>
+      {score}<span className="sr-only"> out of 100, {BAND_LABEL[band]}</span>
+    </span>
+  );
 }
 
 /** Up or down in points. Says it in words too, so colour is never the only sign. */
-export function Change({ value, }: { value: number | null }) {
+export function Change({ value }: { value: number | null }) {
   if (value === null) return null;
   if (Math.abs(value) < 1) return <span className="text-sm text-soft">No change</span>;
   return (
@@ -95,7 +99,7 @@ export function Tabs({ label, items }: { label: string; items: Array<{ href: str
           href={i.href}
           scroll={false}
           aria-current={i.on ? "true" : undefined}
-          className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-[9px] px-3.5 text-[0.9375rem] font-bold ${
+          className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-[9px] px-2.5 sm:px-3.5 text-[0.9375rem] font-bold ${
             i.on ? "bg-ink text-white" : "text-soft hover:bg-wash hover:text-ink"
           }`}
         >
@@ -103,33 +107,6 @@ export function Tabs({ label, items }: { label: string; items: Array<{ href: str
         </Link>
       ))}
     </nav>
-  );
-}
-
-export function RangeTabs({ path, current, days }: { path: string; current: Record<string, string | undefined>; days: number }) {
-  return (
-    <Tabs
-      label="Time range"
-      items={RANGES.map((r) => ({
-        href: hrefWith(path, current, { days: r.days === 30 ? undefined : String(r.days), page: undefined }),
-        label: r.label,
-        on: r.days === days,
-      }))}
-    />
-  );
-}
-
-export function BrandTabs({ path, current, brands, brandId }: { path: string; current: Record<string, string | undefined>; brands: { id: string; name: string }[]; brandId?: string }) {
-  if (brands.length < 2) return null;
-  return (
-    <Tabs
-      label="Brand"
-      items={[{ id: "", name: "All brands" }, ...brands].map((b) => ({
-        href: hrefWith(path, current, { brand: b.id || undefined, outlet: undefined, page: undefined }),
-        label: b.name,
-        on: (brandId ?? "") === b.id,
-      }))}
-    />
   );
 }
 

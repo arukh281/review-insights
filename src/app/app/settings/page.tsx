@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
+import Link from "next/link";
 import { PageHead } from "@/components/ui";
 import { timeAgo } from "@/lib/dates";
 import { prisma } from "@/lib/prisma";
@@ -11,27 +11,11 @@ import { Qr } from "./Qr";
 
 export const metadata: Metadata = { title: "Settings" };
 
-const SECTIONS = [
-  { id: "google", label: "Google" },
-  { id: "brands", label: "Brands and outlets" },
-  { id: "qr", label: "QR codes" },
-  { id: "import", label: "Add from a file" },
-];
-
 /** Only our own sentences are shown, never the value from the address bar. */
 function googleProblem(code: string): string {
   if (code === "access_denied") return "Google was not connected because access was not allowed.";
   if (code === "invalid_state" || code === "missing_code") return "The Google sign-in did not finish. Try connecting again.";
   return "Google could not be connected. Try again in a few minutes.";
-}
-
-function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  return (
-    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-5 border-t-2 border-ink pb-12 pt-5">
-      <h2 id={`${id}-title`} className="mb-3 text-2xl">{title}</h2>
-      {children}
-    </section>
-  );
 }
 
 export default async function Settings({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
@@ -51,14 +35,39 @@ export default async function Settings({ searchParams }: { searchParams: Promise
   });
   const error = typeof sp.google_error === "string" ? sp.google_error : undefined;
 
+  const sections = [
+    { id: "google", label: "Google", now: link ? (link.lastSyncError ? "Needs a look" : "Connected") : "Not connected" },
+    { id: "brands", label: "Brands and outlets", now: `${outlets.length} ${outlets.length === 1 ? "outlet" : "outlets"}` },
+    { id: "qr", label: "QR codes", now: "" },
+    { id: "import", label: "Add reviews from a file", now: "" },
+  ];
+  /** Coming back from Google always lands on the Google part. */
+  const wanted = error || sp.google === "connected" ? "google" : sp.s;
+  const section = sections.find((s) => s.id === wanted);
+
+  if (!section) {
+    return (
+      <div className="max-w-[760px]">
+        <PageHead title="Settings" />
+        <ul className="border-b border-line">
+          {sections.map((s) => (
+            <li key={s.id} className="border-t border-line">
+              <Link href={`/app/settings?s=${s.id}`} className="flex min-h-16 items-center justify-between gap-4 hover:bg-wash">
+                <b className="text-lg">{s.label}</b>
+                <span className="text-soft">{s.now}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-[760px]">
-      <PageHead title="Settings" />
-      <nav aria-label="On this page" className="-mt-3 mb-8 flex flex-wrap gap-x-6">
-        {SECTIONS.map((s) => <a key={s.id} href={`#${s.id}`} className="link inline-flex min-h-11 items-center">{s.label}</a>)}
-      </nav>
-
-      <Section id="google" title="Google">
+      <Link href="/app/settings" className="link mb-2 inline-flex min-h-11 items-center">Settings</Link>
+      <PageHead title={section.label} />
+      {section.id === "google" && <section>
         {error ? (
           <p role="status" className="mb-3 font-bold text-fix">{googleProblem(error)}</p>
         ) : sp.google === "connected" && link ? (
@@ -80,26 +89,25 @@ export default async function Settings({ searchParams }: { searchParams: Promise
         ) : (
           <>
             <p className="mb-4 max-w-[60ch] text-soft">
-              Google must approve API access for this app first. Until then, you can <a href="#import" className="link">add reviews from a file</a>.
+              Google must approve API access for this app first. Until then, you can <a href="/app/settings?s=import" className="link">add reviews from a file</a>.
             </p>
             {/* A full page load, because this leaves for Google. */}
             <a href="/api/google/oauth/start" className="btn btn-ink">Connect Google</a>
           </>
         )}
-      </Section>
+      </section>}
 
-      <Section id="brands" title="Brands and outlets">
+      {section.id === "brands" && <section>
         <Brands brands={brands} />
-      </Section>
+      </section>}
 
-      <Section id="qr" title="QR codes">
-        <p className="mb-4 text-soft">Guests scan the code and tell you how it was.</p>
+      {section.id === "qr" && <section>
         <Qr brands={brands} />
-      </Section>
+      </section>}
 
-      <Section id="import" title="Add reviews from a file">
+      {section.id === "import" && <section>
         <Import brandNames={brands.map((b) => b.name)} outletNames={[...new Set(outlets.map((o) => o.name))]} />
-      </Section>
+      </section>}
     </div>
   );
 }

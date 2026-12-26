@@ -3,7 +3,7 @@
 export function PrintButton() {
   return (
     <button type="button" className="btn btn-ink no-print" onClick={() => window.print()}>
-      Print or save as PDF
+      Print
     </button>
   );
 }

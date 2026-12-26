@@ -16,7 +16,9 @@ function OutletForm({ outlet, onRemoved }: { outlet: Outlet; onRemoved: (r: Resu
   const [url, setUrl] = useState(outlet.googleReviewUrl ?? "");
   const { busy, run, note } = useAction();
   return (
-    <li className="border-t border-line py-4">
+    <li className="border-t border-line">
+      <details className="fold">
+      <summary className="font-bold">{outlet.name}</summary>
       <form onSubmit={submit(() => run(() => updateOutlet(outlet.id, { name, googleReviewUrl: url })))} className="grid gap-3 sm:grid-cols-[1fr_1.6fr]">
         <div>
           <label className="label" htmlFor={`name-${outlet.id}`}>Outlet name</label>
@@ -37,7 +39,8 @@ function OutletForm({ outlet, onRemoved }: { outlet: Outlet; onRemoved: (r: Resu
           />
         </div>
       </form>
-      <Note note={note} />
+      <div className="pb-4"><Note note={note} /></div>
+      </details>
     </li>
   );
 }
@@ -96,49 +99,14 @@ function BrandBlock({ brand, onGone }: { brand: Brand; onGone: (r: Result) => vo
   const [removed, setRemoved] = useState<Result | null>(null);
 
   return (
-    <details className="group border-b border-line">
-      <summary className="flex min-h-14 list-none items-center justify-between gap-4 py-2 [&::-webkit-details-marker]:hidden">
-        <span className="text-lg font-extrabold">{brand.name}</span>
-        <span className="shrink-0 text-sm text-soft">
-          {brand.outlets.length} {brand.outlets.length === 1 ? "outlet" : "outlets"}
-          <b className="ml-3 text-ink underline underline-offset-4 group-open:hidden">Open</b>
-          <b className="ml-3 hidden text-ink underline underline-offset-4 group-open:inline">Close</b>
-        </span>
+    <details className="fold border-b border-line">
+      <summary>
+        <span className="flex-1 text-lg font-extrabold">{brand.name}</span>
+        <span className="text-sm text-soft">{brand.outlets.length} {brand.outlets.length === 1 ? "outlet" : "outlets"}</span>
       </summary>
 
       <div className="grid gap-7 pb-7 pt-2">
-        <form onSubmit={submit(() => rename.run(() => updateBrand(brand.id, { name })))}>
-          <label className="label" htmlFor={`brand-${brand.id}`}>Brand name</label>
-          <div className="flex gap-2">
-            <input id={`brand-${brand.id}`} className="field" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} />
-            <button className="btn btn-line" disabled={rename.busy}>Rename</button>
-          </div>
-          <Note note={rename.note} />
-        </form>
-
-        <Logo brand={brand} />
-
         <div>
-          <label className="flex min-h-11 items-center gap-3 font-bold">
-            <input
-              type="checkbox"
-              role="switch"
-              className="h-6 w-6 shrink-0 accent-ink"
-              checked={brand.autoReplyGood}
-              disabled={auto.busy}
-              onChange={(e) => {
-                const on = e.target.checked;
-                auto.run(() => updateBrand(brand.id, { autoReplyGood: on }));
-              }}
-            />
-            Answer happy reviews automatically
-          </label>
-          <p className="text-sm text-soft">Only 4 and 5 star Google reviews with no complaint. Everything else waits for you. Off by default.</p>
-          <Note note={auto.note} />
-        </div>
-
-        <div>
-          <h3 className="mb-2 text-lg">Outlets</h3>
           <ul>{brand.outlets.map((o) => <OutletForm key={o.id} outlet={o} onRemoved={setRemoved} />)}</ul>
           <Note note={removed} />
           <form
@@ -157,6 +125,38 @@ function BrandBlock({ brand, onGone }: { brand: Brand; onGone: (r: Result) => vo
           </form>
         </div>
 
+        <div>
+          <label className="flex min-h-11 items-center gap-3 font-bold">
+            <input
+              type="checkbox"
+              role="switch"
+              className="h-6 w-6 shrink-0 accent-ink"
+              checked={brand.autoReplyGood}
+              disabled={auto.busy}
+              onChange={(e) => {
+                const on = e.target.checked;
+                auto.run(() => updateBrand(brand.id, { autoReplyGood: on }));
+              }}
+            />
+            Answer happy reviews automatically
+          </label>
+          <p className="text-sm text-soft">Only 4 and 5 stars with no complaint.</p>
+          <Note note={auto.note} />
+        </div>
+
+        <details className="fold border-y border-line">
+          <summary className="font-bold">Name, logo and delete</summary>
+          <div className="grid gap-7 pb-6 pt-2">
+        <form onSubmit={submit(() => rename.run(() => updateBrand(brand.id, { name })))}>
+          <label className="label" htmlFor={`brand-${brand.id}`}>Brand name</label>
+          <div className="flex gap-2">
+            <input id={`brand-${brand.id}`} className="field" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} />
+            <button className="btn btn-line" disabled={rename.busy}>Rename</button>
+          </div>
+          <Note note={rename.note} />
+        </form>
+
+        <Logo brand={brand} />
         <form className="border-t border-line pt-5" onSubmit={submit(() => remove.run(() => deleteBrand(brand.id, confirm), onGone))}>
           <h3 className="text-lg">Delete this brand</h3>
           <p className="mb-2 text-soft">This removes its outlets, guests and reviews from this app. It cannot be undone.</p>
@@ -167,6 +167,8 @@ function BrandBlock({ brand, onGone }: { brand: Brand; onGone: (r: Result) => vo
           </div>
           <Note note={remove.note} />
         </form>
+          </div>
+        </details>
       </div>
     </details>
   );
@@ -181,14 +183,15 @@ export function Brands({ brands }: { brands: Brand[] }) {
     <>
       {brands.length > 0 && <div className="border-t border-line">{brands.map((b) => <BrandBlock key={b.id} brand={b} onGone={setGone} />)}</div>}
       <Note note={gone} />
+      <details className="fold" open={brands.length === 0}>
+      <summary className="text-lg font-extrabold">Add a brand</summary>
       <form
-        className="mt-6"
+        className="pb-6 pt-2"
         onSubmit={submit(() => {
           setGone(null);
           add.run(() => addBrand(name, outlets.split("\n")), () => { setName(""); setOutlets(""); });
         })}
       >
-        <h3 className="mb-3 text-lg">Add a brand</h3>
         <div className="grid gap-3">
           <div>
             <label className="label" htmlFor="new-brand">New brand name</label>
@@ -202,6 +205,7 @@ export function Brands({ brands }: { brands: Brand[] }) {
         </div>
         <Note note={add.note} />
       </form>
+      </details>
     </>
   );
 }

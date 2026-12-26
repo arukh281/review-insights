@@ -74,7 +74,6 @@ export function Qr({ brands }: { brands: Brand[] }) {
           <img src={shown.png} alt={`QR code for ${brand.name}, ${outlet.name}`} width={208} height={208} className="rounded-[12px] border border-line" />
           <div className="min-w-0 flex-1 basis-64">
             <p className="font-bold">{brand.name}, {outlet.name}</p>
-            <p className="break-all text-sm text-soft">{shown.url}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <a className="btn btn-ink" href={shown.png} download={`qr-${slug(brand.name)}-${slug(outlet.name)}.png`}>Download QR</a>
               <button
@@ -86,13 +85,17 @@ export function Qr({ brands }: { brands: Brand[] }) {
                       await navigator.clipboard.writeText(shown.url);
                       return { ok: true, message: "Link copied." };
                     } catch {
-                      return { ok: false, message: "Copy did not work here. Select the link above and copy it." };
+                      return { ok: false, message: "Copy did not work here. Open the guest form and copy the address there." };
                     }
                   })
                 }
               >
                 Copy link
               </button>
+            </div>
+            <details className="fold mt-2">
+              <summary className="font-bold">More</summary>
+              <div className="flex flex-wrap gap-2">
               <a className="btn btn-line" href={shown.url} target="_blank" rel="noreferrer">Open the guest form</a>
               <ConfirmButton
                 label="Make a new link"
@@ -108,7 +111,8 @@ export function Qr({ brands }: { brands: Brand[] }) {
                   })
                 }
               />
-            </div>
+              </div>
+            </details>
           </div>
         </div>
       )}

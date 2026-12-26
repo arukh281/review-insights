@@ -55,6 +55,12 @@ button:disabled { cursor: default; }
     border-radius: 10px; font-size: 1rem;
   }
   .field:focus { outline: 3px solid var(--color-yellow); border-color: var(--color-ink); outline-offset: 0; }
+  .pick { min-height: 44px; padding: 0 0.6rem; border-radius: 10px; background: var(--color-wash); font-weight: 700; font-size: 0.9375rem; }
+  /* A row that opens. The sign on the right turns when it is open. */
+  .fold > summary { display: flex; align-items: center; gap: 1rem; min-height: 56px; list-style: none; }
+  .fold > summary::-webkit-details-marker { display: none; }
+  .fold > summary::after { content: ""; width: 9px; height: 9px; flex: none; margin: 0 4px 4px auto; border: solid var(--color-soft); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform 0.15s; }
+  .fold[open] > summary::after { transform: rotate(225deg); margin-bottom: -4px; }
   .label { display: block; font-weight: 700; font-size: 0.9375rem; margin-bottom: 0.35rem; }
   .chip {
     display: inline-flex; align-items: center; gap: 0.35rem; border-radius: 7px; padding: 0.15rem 0.55rem;

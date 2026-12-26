@@ -31,22 +31,27 @@ export function Import({ brandNames, outletNames }: { brandNames: string[]; outl
         });
       }}
     >
-      <p className="mb-4 text-soft">A CSV file with the columns rating, review and date. You can also add name, brand and outlet.</p>
+      <p className="mb-4 text-soft">A CSV file with rating, review and date.</p>
       <div className="grid gap-3 sm:grid-cols-2">
         <div className="sm:col-span-2">
           <label className="label" htmlFor="csv-file">CSV file</label>
           <input id="csv-file" type="file" accept=".csv,text/csv" className="field file:mr-3 file:font-bold" onChange={(e) => { setFile(e.target.files?.[0] ?? null); setNote(null); setProblems([]); }} />
         </div>
+        <details className="fold sm:col-span-2">
+          <summary className="font-bold">My file has no brand or outlet column</summary>
+          <div className="grid gap-3 pb-3 sm:grid-cols-2">
         <div>
-          <label className="label" htmlFor="csv-brand">Brand, if the file has none</label>
+          <label className="label" htmlFor="csv-brand">Brand</label>
           <input id="csv-brand" className="field" list="brand-names" value={brand} maxLength={80} onChange={(e) => setBrand(e.target.value)} />
           <datalist id="brand-names">{brandNames.map((n) => <option key={n} value={n} />)}</datalist>
         </div>
         <div>
-          <label className="label" htmlFor="csv-outlet">Outlet, if the file has none</label>
+          <label className="label" htmlFor="csv-outlet">Outlet</label>
           <input id="csv-outlet" className="field" list="outlet-names" value={outlet} maxLength={80} onChange={(e) => setOutlet(e.target.value)} />
           <datalist id="outlet-names">{outletNames.map((n) => <option key={n} value={n} />)}</datalist>
         </div>
+          </div>
+        </details>
       </div>
       <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
         <button className="btn btn-ink" disabled={busy}>{busy ? "Adding reviews…" : "Add reviews"}</button>

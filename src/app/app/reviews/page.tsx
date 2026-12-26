@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Empty, PageHead, hrefWith } from "@/components/ui";
+import { Empty, PageHead, Tabs, hrefWith } from "@/components/ui";
 import { addDays } from "@/lib/dates";
 import { parseDays } from "@/lib/insights";
 import { RANGES } from "@/lib/insightLabels";
@@ -14,35 +14,13 @@ type Search = Promise<Record<string, string | string[] | undefined>>;
 type Both = NonNullable<ReviewWhere["both"]>;
 
 const PATH = "/app/reviews";
-const PER_PAGE = 20;
+const PER_PAGE = 10;
 const DEFAULT_DAYS = 90;
 const VIEWS = [
   { id: "todo", label: "To answer", state: { replyState: { in: ["draft", "held"] } }, none: "Nothing is waiting for a reply" },
-  { id: "held", label: "Held", state: { replyState: "held" }, none: "Nothing is held for you to read" },
   { id: "answered", label: "Answered", state: { replyState: "posted" }, none: "No answered reviews yet" },
   { id: "all", label: "All", state: {}, none: "No reviews" },
 ] satisfies Array<{ id: string; label: string; state: Both; none: string }>;
-
-function Tabs({ label, items }: { label: string; items: Array<{ href: string; label: string; count?: number; on: boolean }> }) {
-  return (
-    <nav aria-label={label} className="-mx-1 flex max-w-full gap-1 overflow-x-auto px-1 py-1">
-      {items.map((i) => (
-        <Link
-          key={i.href}
-          href={i.href}
-          scroll={false}
-          aria-current={i.on ? "true" : undefined}
-          className={`inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-[9px] px-2 text-sm font-bold sm:px-3.5 sm:text-[0.9375rem] ${
-            i.on ? "bg-ink text-white" : "text-soft hover:bg-wash hover:text-ink"
-          }`}
-        >
-          {i.label}
-          {i.count !== undefined && <span className="tabular-nums">{i.count}</span>}
-        </Link>
-      ))}
-    </nav>
-  );
-}
 
 export default async function Reviews({ searchParams }: { searchParams: Search }) {
   const sp = await searchParams;
@@ -113,39 +91,30 @@ export default async function Reviews({ searchParams }: { searchParams: Search }
   const rows = opened ? [opened, ...listed.filter((r) => r.key !== opened.key)] : listed;
 
   const filtered = Object.values(filters).some(Boolean);
-  const range = RANGES.find((r) => r.days === days)!.label;
   const link = (change: Record<string, string | undefined>) => hrefWith(PATH, current, { page: undefined, ...change });
 
   return (
     <Announce>
-      <PageHead
-        title="Reviews"
-        side={
-          <Tabs
-            label="Time range"
-            items={RANGES.map((r) => ({ href: link({ days: r.days === DEFAULT_DAYS ? undefined : String(r.days) }), label: r.label, on: r.days === days }))}
-          />
-        }
-      >
-        What guests said, and your answers.
-      </PageHead>
-
-      <div className="mb-4">
+      <div className="max-w-[760px]">
+      <PageHead title="Reviews" />
+      <div className="mb-6 flex flex-wrap items-start justify-between gap-x-1 gap-y-2">
         <Tabs
           label="Which reviews"
-          items={VIEWS.map((v, i) => ({ href: link({ view: v.id === "todo" ? undefined : v.id }), label: v.label, count: counts[i], on: v.id === view.id }))}
+          items={VIEWS.map((v, i) => ({
+            href: link({ view: v.id === "todo" ? undefined : v.id }),
+            label: v.id === "todo" ? `${v.label} (${counts[i]})` : v.label,
+            on: v.id === view.id,
+          }))}
         />
-      </div>
-      <div className="mb-6">
-        <Filters brands={brands} v={filters} keep={{ view: current.view, days: daysParam }} />
+        <Filters brands={brands} v={filters} view={current.view} days={days} />
       </div>
 
       {rows.length === 0 ? (
         <Empty title={filtered ? "No reviews match these filters" : view.none}>
           <p>
             {filtered
-              ? `Nothing in the last ${range} fits. Change a filter or clear them all.`
-              : `This covers the last ${range}. Pick a longer time range to look further back.`}
+              ? "Change a filter or clear them all."
+              : "Pick a longer time in the filter to look further back."}
           </p>
           {filtered && (
             <Link href={hrefWith(PATH, { view: current.view, days: daysParam }, {})} className="btn btn-line mt-6">Clear filters</Link>
@@ -153,7 +122,7 @@ export default async function Reviews({ searchParams }: { searchParams: Search }
         </Empty>
       ) : (
         <ul className="border-b border-line">
-          {rows.map((r) => <ReviewRow key={r.key} r={r} />)}
+          {rows.map((r, i) => <ReviewRow key={r.key} r={r} first={i === 0 && view.id === "todo"} />)}
         </ul>
       )}
 
@@ -168,6 +137,7 @@ export default async function Reviews({ searchParams }: { searchParams: Search }
           ) : <span />}
         </nav>
       )}
+      </div>
     </Announce>
   );
 }

@@ -37,7 +37,7 @@ async function raiseSeriousAlert(ownerId: string, r: StoredReview, reasons: stri
       kind: "serious",
       title: `${reasons[0]}: ${r.brandName}, ${r.outletName}`,
       body: r.text.slice(0, 180),
-      href: `/app/reviews?view=held&open=${encodeURIComponent(r.key)}`,
+      href: `/app/reviews?open=${encodeURIComponent(r.key)}`,
       dedupeKey: `serious:${r.key}`,
     },
     update: {},
