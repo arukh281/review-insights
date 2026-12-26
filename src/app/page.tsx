@@ -21,10 +21,10 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
         <p className="text-2xl font-black tracking-[-0.04em]">GuestWhat</p>
         <div className="my-auto py-12">
           <p className="mb-5 flex items-center gap-3 font-bold"><Stars value={3} size={24} /> An example review</p>
-          <p className="max-w-[16ch] text-[clamp(2.1rem,1.2rem+3.8vw,4rem)] font-black leading-[1.22] tracking-[-0.035em]">
+          <p className="max-w-[15ch] text-[clamp(2.1rem,1.2rem+3.4vw,3.7rem)] [&_mark]:whitespace-nowrap [&_mark]:px-[0.16em] font-black leading-[1.22] tracking-[-0.035em]">
             “<MarkedText
               text="Best pizza in ages, but my order was wrong. Still, I’d go back."
-              topics={[{ quote: "order was wrong", kind: "complaint" }]}
+              topics={[{ quote: "order was wrong.", kind: "complaint" }]}
             />”
           </p>
         </div>
@@ -37,7 +37,6 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
         {error && <p role="alert" className="mt-6 rounded-[10px] bg-fix-wash px-4 py-3 font-bold text-fix">{ERRORS[error] ?? "Sign-in did not work. Please try again."}</p>}
         <div className="mt-9 flex flex-wrap gap-3">
           {/* A plain link: this address leaves the app for Google. */}
-          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a href="/api/auth/google/start" className="btn btn-ink">Sign in with Google</a>
           {demo && (
             <form action="/api/demo/start" method="post"><button className="btn btn-line">Look around the demo</button></form>

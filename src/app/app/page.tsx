@@ -2,8 +2,10 @@ import Link from "next/link";
 import { BandChip, BrandTabs, Change, Empty, MarkedText, PageHead, RangeTabs, Stars } from "@/components/ui";
 import { TrendChart } from "@/components/TrendChart";
 import { FIRST_STEP, getOverview, parseDays, type Evidence, type Fix, type TopicScore } from "@/lib/insights";
+import { prisma } from "@/lib/prisma";
 import { countReviews, findReviews } from "@/lib/reviewStore";
 import { getWorkspace } from "@/lib/workspace";
+import { Notices } from "./Notices";
 
 type Search = Promise<Record<string, string | undefined>>;
 const place = (f: { brandName: string; outletName: string }) => `${f.brandName}, ${f.outletName}`;
@@ -33,7 +35,7 @@ function TopFix({ fix, days }: { fix: Fix; days: number }) {
             <div><dt className="text-sm">Complaints</dt><dd className="text-3xl font-black tabular-nums">{fix.complaints}<span className="text-base font-bold"> of {fix.mentions}</span></dd></div>
           </dl>
           <p className="mt-6 max-w-[42ch]"><b>A first step:</b> {FIRST_STEP[fix.id]}</p>
-          <Link href={`/app/reviews?outlet=${fix.outletId}&topic=${fix.id}&days=${days}`} className="btn btn-ink mt-6">Read what guests said</Link>
+          <Link href={`/app/reviews?view=all&outlet=${fix.outletId}&topic=${fix.id}&days=${days}`} className="btn btn-ink mt-6">Read what guests said</Link>
         </div>
         {fix.evidence.length > 0 && (
           <div className="grid content-start gap-5 rounded-[12px] bg-white p-5 sm:p-6">
@@ -73,10 +75,14 @@ export default async function Home({ searchParams }: { searchParams: Search }) {
   const days = parseDays(sp.days);
   const brandId = brands.some((b) => b.id === sp.brand) ? sp.brand : undefined;
   const outletIds = outlets.filter((o) => !brandId || o.brandId === brandId).map((o) => o.id);
-  const [data, held, waiting] = await Promise.all([
+  const [data, held, waiting, notices] = await Promise.all([
     getOverview(user.id, outlets, { days, brandId }),
     findReviews({ ownerId: user.id, outletIds, both: { replyState: "held" } }, { skip: 0, take: 50 }),
     countReviews({ ownerId: user.id, outletIds, both: { replyState: { in: ["draft", "held"] } } }),
+    prisma.alert.findMany({
+      where: { ownerId: user.id, readAt: null, kind: { not: "serious" } },
+      select: { id: true, title: true, body: true, href: true }, orderBy: { createdAt: "desc" }, take: 3,
+    }),
   ]);
   const { totals, fixes } = data;
   const current = { days: sp.days, brand: brandId };
@@ -87,6 +93,7 @@ export default async function Home({ searchParams }: { searchParams: Search }) {
       <PageHead title="What needs you now" side={<RangeTabs path="/app" current={current} days={days} />} />
       <div className="-mt-3 mb-6"><BrandTabs path="/app" current={current} brands={brands} brandId={brandId} /></div>
 
+      <Notices items={notices} />
       {held.length > 0 && (
         <Link href="/app/reviews?view=held" className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-[14px] bg-fix px-5 py-4 text-white hover:bg-[#a92312]">
           <b className="text-lg">{held.length} serious {held.length === 1 ? "review is" : "reviews are"} waiting for you</b>

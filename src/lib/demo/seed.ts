@@ -27,7 +27,7 @@ export async function resetDemo(): Promise<{ reviews: number }> {
     });
     await prisma.reviewToken.create({ data: { businessId: brand.id, token: `demo-${brandName.normalize("NFD").replace(/[^a-z]+/gi, "").toLowerCase()}` } });
     for (const [i, name] of [...new Set(rows.filter((r) => r.brand === brandName).map((r) => r.outlet))].entries()) {
-      const outlet = await prisma.businessLocation.create({ data: { businessId: brand.id, name, sortOrder: i } });
+      const outlet = await prisma.businessLocation.create({ data: { businessId: brand.id, name, sortOrder: i, googleReviewUrl: "https://www.google.com/maps" } });
       const listing = await prisma.googleLocation.create({
         data: {
           linkId: link.id, accountName: "accounts/demo", locationName: `accounts/demo/locations/${outlet.id}`,
@@ -42,7 +42,6 @@ export async function resetDemo(): Promise<{ reviews: number }> {
   await prisma.externalReview.createMany({
     data: rows.map((r, i) => {
       const topics = parseTopics(r.topics);
-      const input = { rating: r.stars, topics, serious: r.serious };
       const time = new Date(now - r.daysAgo * DAY - ((i * 37) % 600) * 60_000);
       /** Older reviews already have an answer, so the inbox looks lived in. */
       const answered = r.daysAgo > 6 && r.serious.length === 0;
@@ -51,8 +50,8 @@ export async function resetDemo(): Promise<{ reviews: number }> {
         rating: r.stars, comment: r.text, reviewerName: r.name, createTime: time, updateTime: time,
         topics, topicsSource: "ai", mood: r.mood, seriousReasons: r.serious,
         ...(answered
-          ? { replyState: "posted", replyText: plainReply(input), replyUpdateTime: new Date(time.getTime() + DAY) }
-          : { replyState: r.serious.length ? "held" : "draft", replyDraft: plainReply(input) }),
+          ? { replyState: "posted", replyText: r.reply, replyUpdateTime: new Date(time.getTime() + DAY) }
+          : { replyState: r.serious.length ? "held" : "draft", replyDraft: r.reply }),
       };
     }),
   });

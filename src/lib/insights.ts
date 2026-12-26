@@ -11,6 +11,8 @@ import { TOPICS, ratingForTopic, type TopicId } from "@/lib/topics";
 
 /** Fewer mentions than this is one guest's bad day, not a pattern. */
 export const MIN_MENTIONS = 3;
+/** One complaint alone never puts a topic on the fix list. */
+export const MIN_COMPLAINTS = 2;
 
 export function parseDays(raw: string | string[] | undefined): number {
   const n = Number(Array.isArray(raw) ? raw[0] : raw);
@@ -108,7 +110,7 @@ export function scoreTopics(now: StoredReview[], before: StoredReview[]): TopicS
       complaints,
       praises,
       urgency:
-        band === "none"
+        band === "none" || complaints < MIN_COMPLAINTS
           ? 0
           : priorityScore({
               taggedCountWindow: ratings.length,
@@ -117,7 +119,7 @@ export function scoreTopics(now: StoredReview[], before: StoredReview[]): TopicS
             }),
       evidence: evidence
         .filter((e) => e.kind === wanted)
-        .sort((a, b) => Number(Boolean(b.quote)) - Number(Boolean(a.quote)) || b.time.getTime() - a.time.getTime())
+        .sort((a, b) => Number(Boolean(b.quote)) - Number(Boolean(a.quote)) || (wanted === "praise" ? b.rating - a.rating : 0) || b.time.getTime() - a.time.getTime())
         .slice(0, 4)
         .map(({ key, text, quote, rating, time, outletName, brandName }) => ({ key, text, quote, rating, time, outletName, brandName })),
     };

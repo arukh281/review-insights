@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { randomUUID } from "crypto";
 import { shouldUseSecureCookie } from "@/lib/cookieSecure";
 import { getGoogleOAuthScopes } from "@/lib/googleAuth";
+import { prisma } from "@/lib/prisma";
 import { requireOwnerSession } from "@/lib/ownerSession";
 
 const GOOGLE_AUTH_ENDPOINT = "https://accounts.google.com/o/oauth2/v2/auth";
@@ -11,6 +12,10 @@ export async function GET(req: NextRequest) {
   if ("response" in auth) {
     return NextResponse.redirect(new URL("/", req.url));
   }
+
+  const user = await prisma.user.findUnique({ where: { id: auth.session.userId }, select: { isDemo: true } });
+  /** The demo is shared: nobody may attach a real Google account to it. */
+  if (!user || user.isDemo) return NextResponse.redirect(new URL("/app/settings", req.url));
 
   const clientId = process.env.GOOGLE_CLIENT_ID;
   const redirectUri = process.env.GOOGLE_REDIRECT_URI;

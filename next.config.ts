@@ -30,6 +30,7 @@ const nextConfig: NextConfig = {
     ];
   },
   turbopack: {
+    root: import.meta.dirname,
     resolveAlias: {
       tailwindcss: tailwindCssStylesheet,
     },

@@ -48,6 +48,9 @@ export async function GET(req: NextRequest) {
     );
   }
 
+  const user = await prisma.user.findUnique({ where: { id: session.userId }, select: { isDemo: true } });
+  if (!user || user.isDemo) return NextResponse.redirect(new URL("/app/settings", req.url));
+
   try {
     const tokens = await exchangeBusinessCodeForTokens(code);
 

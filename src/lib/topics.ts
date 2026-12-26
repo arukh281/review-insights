@@ -32,9 +32,9 @@ export const topicLabel = (id: TopicId): string => LABELS.get(id) ?? id;
 export function readableText(comment: string | null | undefined): string {
   const text = (comment ?? "").trim();
   if (!/\(Translated by Google\)/i.test(text)) return text;
-  const [first, second = ""] = text.split(/\(Original\)/i);
-  const translated = /\(Translated by Google\)/i.test(first) ? first : second;
-  return translated.replace(/\(Translated by Google\)/gi, "").trim();
+  /** Either "(Translated by Google) English (Original) other" or "other (Translated by Google) English". */
+  const afterMark = text.split(/\(Translated by Google\)/i)[1] ?? "";
+  return afterMark.split(/\(Original\)/i)[0].trim() || text;
 }
 
 /** Keyword reading: instant and free, used until the AI has read the review. */

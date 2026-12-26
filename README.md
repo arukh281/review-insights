@@ -1,93 +1,47 @@
-# Review Insights
+# GuestWhat
 
-Owner-first review management app built with Next.js, Prisma, and PostgreSQL.
-Business owners sign in with Google, generate tokenized public review links, and optionally sync Google Business Profile reviews.
+Reads a restaurant group's guest reviews and shows what to fix first at every outlet.
 
 ## What it does
 
-- **Collect reviews:** each business location gets a tokenized public review link (with a QR code), and existing Google Business Profile reviews can be imported.
-- **Sort them:** an LLM files every review into six subject buckets: staff and service, food and drinks, cleanliness and ambience, stock and orders, pricing and trust, and delivery and operations.
-- **Act on them:** health scores, plus an organisation-level strategy that surfaces the top improvement priorities.
+- **Home:** the most urgent topic at any outlet, with the guests' own words marked.
+- **Outlets:** every outlet scored on food, service, orders, price, cleanliness and delivery.
+- **Reviews:** one inbox. Replies are drafted; a person approves them. Serious ones are held.
+- **Monday:** one printable page about the week that ended.
+- **Guests:** Google keeps one review per person. The QR form keeps every visit.
+- **Settings:** brands, outlets, Google, QR codes, uploading reviews from a file.
 
-## Stack
+## How a score is made
 
-Next.js 16 (App Router), React 19, Prisma 5, PostgreSQL, Tailwind 4
+AI finds what a guest praised or complained about, and must quote the guest's exact words. Set rules do the rest (`src/lib/insights.ts`, `src/lib/topicComplaints.ts`):
 
-## Quick start
+1. A complaint counts as at most 2 stars for that topic, praise as at least 4.
+2. The average becomes 0 to 100, minus up to 15 points for the share of 1 and 2 star ratings.
+3. Under 40 is fix now, 40 to 69 is watch, 70 and over is working well.
+4. Urgency = mentions × (100 − score) ÷ 100, up to doubled when the score is falling.
+5. Fewer than 3 mentions is not scored. Fewer than 2 complaints is never urgent.
+
+Accuracy on 120 invented, labelled reviews: `npx tsx --env-file=.env scripts/topic-complaints/check-ai.ts`. Quote the "held" half and do not tune on it.
+
+## Run it
+
+Needs Node 22 and PostgreSQL.
 
 ```bash
 npm install
+cp .env.example .env      # fill it in
 npx prisma migrate deploy
+npm run demo:reset        # example account (needs DEMO_MODE=1)
 npm run dev
 ```
 
-Open `http://localhost:3000`, sign in with Google, then continue in `/admin`.
+`npm test` runs on a separate database called `guestwhat_test` (create it once with `createdb guestwhat_test`). It uses a pretend Google.
 
-## Environment variables
+## Going live
 
-| Variable | Purpose |
-| --- | --- |
-| `DATABASE_URL` | PostgreSQL connection string |
-| `DIRECT_URL` | Direct database URL required by Prisma schema |
-| `OPENROUTER_API_KEY` | OpenRouter API key for LLM features |
-| `SESSION_SECRET` | Required (32+ chars), signs owner session cookie |
-| `GOOGLE_CLIENT_ID` | OAuth web client ID |
-| `GOOGLE_CLIENT_SECRET` | OAuth client secret |
-| `APP_GOOGLE_REDIRECT_URI` | Owner login callback (e.g. `/api/auth/google/callback`) |
-| `GOOGLE_REDIRECT_URI` | Google Business callback (e.g. `/api/google/oauth/callback`) |
-| `GOOGLE_OAUTH_SCOPES` | Optional, defaults to GBP scope |
-| `ENCRYPTION_KEY` | Required in production, encrypts linked Google tokens |
+1. Set every variable in `.env.example` on the host.
+2. **Ask Google for Business Profile API access** for the Google Cloud project, and turn on these three APIs: My Business Account Management, My Business Business Information, Google My Business. Until Google approves, sync shows a clear message and reviews can be added from a file.
+3. Add the two callback addresses to the Google OAuth client.
+4. `vercel.json` runs `/api/cron/daily` at 7:00 in India. It syncs, reads, drafts, makes the Monday page and resets the demo. It needs `CRON_SECRET`.
 
-## Core workflows
-
-### 1) Owner flow
-
-- Sign in with Google at `/`
-- Create business and locations in `/admin`
-- Mint review link token
-- Share `/review/[token]` with customers
-
-### 2) Google Business (optional)
-
-- Connect account from `/admin`
-- Sync imported reviews
-- Analyze both internal + external reviews in admin dashboards
-
-### 3) Manual local/Supabase ingest operations
-
-- Main runbook: `docs/runbooks/local-and-supabase-ingest.md`
-- One-command interactive ops menu: `bash scripts/ops/run.sh` (or `npm run ops`)
-- Interactive scripts are in `scripts/ops/`:
-  - `scripts/ops/run.sh` (single menu for all ops actions)
-  - `scripts/ops/local.sh` (bootstrap local DB)
-  - `scripts/ops/ingest.sh` (unified local/Supabase ingest)
-  - `scripts/ops/delete-local.sh`
-  - `scripts/ops/delete-supabase.sh`
-  - `scripts/ops/reset-db.sh`
-
-## NPM scripts
-
-- `npm run dev` - start local dev server
-- `npm run build` - prisma migrate deploy + prisma generate + next build
-- `npm run start` - start production server
-- `npm run lint` - run Next.js lint checks
-- `npm run seed:google-mock` - seed mock Google reviews
-- `npm run ingest:manual-google` - ingest manual Google review JSON
-
-## Project structure
-
-- `src/` - app routes, API handlers, shared libraries
-- `prisma/` - schema and database model definitions
-- `scripts/` - operational and ingest tooling
-- `scripts/reviews/` - manual review JSON datasets for ingest
-- `scripts/ops/` - shell wrappers for local/Supabase data workflows
-- `docs/` - operational docs and runbooks
-- `report/` - academic report assets and generated LaTeX outputs
-
-## Key paths
-
-- Session handling: `src/lib/ownerSession.ts`
-- Owner data scoping: `src/lib/ownerScope.ts`
-- Prisma schema: `prisma/schema.prisma`
-- Route protection: `src/middleware.ts`
-- Ingest runbook: `docs/runbooks/local-and-supabase-ingest.md`
+Changing `SESSION_SECRET` signs everyone out and stops old guests being recognised by phone number. Changing `ENCRYPTION_KEY` makes saved Google sign-ins and phone numbers unreadable.

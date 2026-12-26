@@ -30,12 +30,12 @@ export function BandChip({ band }: { band: Band }) {
 }
 
 /** Up or down in points. Says it in words too, so colour is never the only sign. */
-export function Change({ value, unit = "points" }: { value: number | null; unit?: string }) {
+export function Change({ value, }: { value: number | null }) {
   if (value === null) return null;
   if (Math.abs(value) < 1) return <span className="text-sm text-soft">No change</span>;
   return (
     <span className={`whitespace-nowrap text-sm font-bold ${value > 0 ? "text-good" : "text-fix"}`}>
-      {value > 0 ? "Up" : "Down"} {Math.abs(Math.round(value))} {unit}
+      {value > 0 ? "Up" : "Down"} {Math.abs(Math.round(value))} {Math.abs(Math.round(value)) === 1 ? "point" : "points"}
     </span>
   );
 }
@@ -95,7 +95,7 @@ export function Tabs({ label, items }: { label: string; items: Array<{ href: str
           href={i.href}
           scroll={false}
           aria-current={i.on ? "true" : undefined}
-          className={`inline-flex min-h-10 items-center whitespace-nowrap rounded-[9px] px-3.5 text-[0.9375rem] font-bold ${
+          className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-[9px] px-3.5 text-[0.9375rem] font-bold ${
             i.on ? "bg-ink text-white" : "text-soft hover:bg-wash hover:text-ink"
           }`}
         >

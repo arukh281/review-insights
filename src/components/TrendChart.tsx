@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { TrendPoint } from "@/lib/insights";
 
-const W = 640, H = 190, L = 28, R = 12, T = 14, B = 26;
+const W = 640, H = 220, L = 44, R = 12, T = 14, B = 34;
 const day = (iso: string) => new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" }).format(new Date(iso));
 
 /** Average stars over time. Periods with no reviews leave a gap instead of a made-up point. */
@@ -36,14 +36,14 @@ export function TrendChart({ points }: { points: TrendPoint[] }) {
         {ticks.map((t) => (
           <g key={t}>
             <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke="#e3e1db" />
-            <text x={0} y={y(t) + 4} fontSize="12" fill="#625d54">{Number.isInteger(t) ? t : t.toFixed(1)}</text>
+            <text x={0} y={y(t) + 5} className="fill-soft text-[24px] sm:text-[15px]">{Number.isInteger(t) ? t : t.toFixed(1)}</text>
           </g>
         ))}
         <line x1={x(shown)} x2={x(shown)} y1={T} y2={H - B} stroke="#17130e" strokeDasharray="2 4" opacity={at === null ? 0 : 0.5} />
         {lines.map((d) => <path key={d} d={d} fill="none" stroke="#17130e" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />)}
         {p.average !== null && <circle cx={x(shown)} cy={y(p.average)} r="6" fill="#ffc93c" stroke="#17130e" strokeWidth="2.5" />}
-        <text x={L} y={H - 6} fontSize="12" fill="#625d54">{day(points[0].from)}</text>
-        <text x={W - R} y={H - 6} fontSize="12" fill="#625d54" textAnchor="end">Today</text>
+        <text x={L} y={H - 4} className="fill-soft text-[24px] sm:text-[15px]">{day(points[0].from)}</text>
+        <text x={W - R} y={H - 4} className="fill-soft text-[24px] sm:text-[15px]" textAnchor="end">Today</text>
         {points.map((q, i) => (
           <rect key={q.from} x={x(i) - (W - L - R) / points.length / 2} y={0} width={(W - L - R) / points.length} height={H} fill="transparent" onPointerEnter={() => setAt(i)} onPointerDown={() => setAt(i)} />
         ))}

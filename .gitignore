@@ -75,3 +75,5 @@ report/
 prompt_context/
 context.md
 report.md
+
+!.env.example
