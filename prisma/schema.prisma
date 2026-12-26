@@ -11,40 +11,51 @@ datasource db {
 }
 
 model User {
-  id            String   @id @default(cuid())
-  googleSub     String   @unique
-  email         String?
-  name          String?
-  image         String?
-  createdAt     DateTime @default(now())
-  updatedAt     DateTime @updatedAt
+  id        String   @id @default(cuid())
+  googleSub String   @unique
+  email     String?
+  name      String?
+  image     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 
-  business             Business?
-  googleAccountLinks   GoogleAccountLink[]
+  /// Shared demo account: example data, never talks to Google or the AI.
+  isDemo Boolean @default(false)
+
+  businesses         Business[]
+  googleAccountLinks GoogleAccountLink[]
+  weeklyReports      WeeklyReport[]
+  alerts             Alert[]
 }
 
 model Business {
-  id          String   @id @default(cuid())
-  ownerId     String   @unique
-  displayName String
-  logoUrl     String?
+  id                        String   @id @default(cuid())
+  ownerId                   String
+  displayName               String
+  logoUrl                   String?
   /// Free-text description for onboarding; used for LLM analytics-bucket suggestions only.
-  businessDescription String?
+  businessDescription       String?
   /// Subject buckets to show in analytics; empty = all buckets (legacy default).
   analyticsSubjectBucketIds String[] @default([])
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  createdAt                 DateTime @default(now())
+  updatedAt                 DateTime @updatedAt
 
   /// manual | scheduled (scheduled is config-only until cron exists)
-  analyticsBucketMode             String    @default("manual")
+  analyticsBucketMode           String    @default("manual")
   analyticsBucketLastComputedAt DateTime?
-  analyticsBucketComputeStatus    String    @default("idle")
-  analyticsBucketScheduleCron     String?
+  analyticsBucketComputeStatus  String    @default("idle")
+  analyticsBucketScheduleCron   String?
+
+  /// Post drafted replies to happy, complaint-free Google reviews without asking.
+  autoReplyGood Boolean @default(false)
 
   owner        User               @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   locations    BusinessLocation[]
   reviewTokens ReviewToken[]
   reviews      Review[]
+  guests       Guest[]
+
+  @@index([ownerId])
 }
 
 model BusinessLocation {
@@ -55,8 +66,12 @@ model BusinessLocation {
   createdAt  DateTime @default(now())
   updatedAt  DateTime @updatedAt
 
-  business Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
-  reviews  Review[]
+  /// Google "write a review" page, offered to guests after the QR form.
+  googleReviewUrl String?
+
+  business        Business         @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  reviews         Review[]
+  googleLocations GoogleLocation[]
 
   @@index([businessId])
 }
@@ -75,21 +90,91 @@ model ReviewToken {
 }
 
 model Review {
-  id                   String   @id @default(uuid())
-  rating               Int
-  userReview           String
-  aiResponse           String
-  aiSummary            String
-  aiActions            String
-  createdAt            DateTime @default(now())
-  businessId           String?
-  businessLocationId   String?
+  id                 String    @id @default(uuid())
+  rating             Int
+  userReview         String
+  aiResponse         String
+  aiSummary          String
+  aiActions          String
+  createdAt          DateTime  @default(now())
+  businessId         String?
+  businessLocationId String?
+  /// "qr" = guest form, "import" = uploaded file
+  source             String    @default("qr")
+  reviewerName       String?
+  /// Stops the same uploaded row being imported twice.
+  importKey          String?   @unique
+  guestId            String?
+  ipHash             String?
+  replyText          String?
+  replyUpdateTime    DateTime?
 
-  business           Business?         @relation(fields: [businessId], references: [id], onDelete: SetNull)
-  businessLocation   BusinessLocation? @relation(fields: [businessLocationId], references: [id], onDelete: SetNull)
+  /// What the review says about each topic: [{ id, kind, quote? }]. See lib/topics.ts.
+  topics         Json?
+  /// null = not read yet, "rules" = keyword rules, "ai" = AI reading
+  topicsSource   String?
+  mood           String?
+  seriousReasons String[] @default([])
+  replyDraft     String?
+  /// none | draft | held | posted | skipped
+  replyState     String   @default("none")
+
+  guest            Guest?            @relation(fields: [guestId], references: [id], onDelete: SetNull)
+  business         Business?         @relation(fields: [businessId], references: [id], onDelete: SetNull)
+  businessLocation BusinessLocation? @relation(fields: [businessLocationId], references: [id], onDelete: SetNull)
 
   @@index([businessId])
-  @@index([businessLocationId])
+  @@index([businessLocationId, createdAt])
+  @@index([guestId])
+}
+
+/// A guest who left a phone number, with consent. Number is encrypted; the hash finds repeat visits.
+model Guest {
+  id             String   @id @default(cuid())
+  businessId     String
+  name           String?
+  phoneHash      String
+  phoneEncrypted String
+  phoneLast4     String
+  consentText    String
+  consentAt      DateTime
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  business Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  reviews  Review[]
+
+  @@unique([businessId, phoneHash])
+}
+
+model WeeklyReport {
+  id        String   @id @default(cuid())
+  ownerId   String
+  /// Monday (India time) of the week the page covers, as YYYY-MM-DD
+  weekStart String
+  payload   Json
+  createdAt DateTime @default(now())
+
+  owner User @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@unique([ownerId, weekStart])
+}
+
+model Alert {
+  id        String    @id @default(cuid())
+  ownerId   String
+  /// serious | sync | weekly
+  kind      String
+  title     String
+  body      String
+  href      String?
+  dedupeKey String    @unique
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  owner User @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@index([ownerId, createdAt])
 }
 
 enum ExternalReviewPlatform {
@@ -97,7 +182,7 @@ enum ExternalReviewPlatform {
 }
 
 model GoogleAccountLink {
-  id                 String              @id @default(cuid())
+  id                 String    @id @default(cuid())
   ownerId            String
   googleAccountEmail String?
   accessToken        String
@@ -105,28 +190,39 @@ model GoogleAccountLink {
   tokenExpiry        DateTime
   scope              String
   lastSyncedAt       DateTime?
-  createdAt          DateTime           @default(now())
-  updatedAt          DateTime           @updatedAt
+  lastSyncError      String?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
 
-  owner      User              @relation(fields: [ownerId], references: [id], onDelete: Cascade)
-  locations  GoogleLocation[]
+  owner     User             @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  locations GoogleLocation[]
 
   @@index([ownerId])
 }
 
 model GoogleLocation {
-  id            String            @id @default(cuid())
-  linkId        String
-  accountName   String
-  locationName  String
-  locationTitle String
-  createdAt     DateTime          @default(now())
-  updatedAt     DateTime          @updatedAt
+  id                 String    @id @default(cuid())
+  linkId             String
+  accountName        String
+  locationName       String
+  locationTitle      String
+  address            String?
+  reviewUrl          String?
+  /// Outlet this Google listing belongs to.
+  businessLocationId String?
+  /// First full import: where to carry on from, and when it finished.
+  backfillToken      String?
+  backfilledAt       DateTime?
+  newestUpdateAt     DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
 
-  link          GoogleAccountLink @relation(fields: [linkId], references: [id], onDelete: Cascade)
-  reviews       ExternalReview[]
+  link    GoogleAccountLink @relation(fields: [linkId], references: [id], onDelete: Cascade)
+  reviews ExternalReview[]
+  outlet  BusinessLocation? @relation(fields: [businessLocationId], references: [id], onDelete: SetNull)
 
   @@unique([linkId, locationName])
+  @@index([businessLocationId])
 }
 
 model ExternalReview {
@@ -144,10 +240,20 @@ model ExternalReview {
   sourceUrl        String?
   aiSummary        String?
   aiActions        String?
-  createdAt        DateTime               @default(now())
-  updatedAt        DateTime               @updatedAt
+  /// What the review says about each topic: [{ id, kind, quote? }]. See lib/topics.ts.
+  topics           Json?
+  /// null = not read yet, "rules" = keyword rules, "ai" = AI reading
+  topicsSource     String?
+  mood             String?
+  seriousReasons   String[]               @default([])
+  replyDraft       String?
+  /// none | draft | held | posted | skipped
+  replyState       String                 @default("none")
 
-  location         GoogleLocation         @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  location GoogleLocation @relation(fields: [locationId], references: [id], onDelete: Cascade)
 
   @@unique([platform, externalReviewId, locationId])
   @@index([platform, externalReviewId])

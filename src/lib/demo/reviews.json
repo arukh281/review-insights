@@ -1,0 +1,6034 @@
+[
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Ananya R.",
+  "text": "Margherita was spot on tonight, blistered crust and fresh basil.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Margherita was spot on tonight"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 1,
+  "stars": 4,
+  "name": "Rohit S.",
+  "text": "good pizza, quick service for a saturday",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good pizza"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "quick service for a saturday"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 2,
+  "stars": 1,
+  "name": "Megha T.",
+  "text": "Found a long hair baked into the cheese of our farmhouse pizza. Showed it to the server, we left after that.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "hair baked into the cheese"
+   }
+  ],
+  "serious": [
+   "Something in the food"
+  ]
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Daniel F.",
+  "text": "Came for my sister's birthday and the staff sorted out candles without us even asking. Lovely touch.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "staff sorted out candles"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 5,
+  "stars": 4,
+  "name": "Ishaan M.",
+  "text": "pepperoni is legit. seating a bit tight though",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "pepperoni is legit"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "seating a bit tight though"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 6,
+  "stars": 5,
+  "name": "Kavya N.",
+  "text": "Not slow at all, even with a full house on Friday night.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Not slow at all"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 8,
+  "stars": 5,
+  "name": "Farhan A.",
+  "text": "Truffle mushroom pie. That's it, that's the review.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Truffle mushroom pie"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 9,
+  "stars": 3,
+  "name": "Sneha P.",
+  "text": "The pizza was fine but nothing I'd cross town for. Garlic bread was better than the main.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "pizza was fine"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 11,
+  "stars": 4,
+  "name": "Vikram J.",
+  "text": "Solid thin crust. Took the family on Sunday lunch, everyone found something.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Solid thin crust"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 13,
+  "stars": 5,
+  "name": "Priya K.",
+  "text": "our server Arun recommended the hot honey one and wow, what a call!!",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "server Arun recommended"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "hot honey one"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 15,
+  "stars": 2,
+  "name": "Nikhil B.",
+  "text": "Waited nearly 40 minutes for two pizzas on a weekday afternoon. Half empty room too.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Waited nearly 40 minutes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 16,
+  "stars": 4,
+  "name": "Tanvi D.",
+  "text": "Nice spot for a catch up. Washroom was clean, which I always check.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Washroom was clean"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 18,
+  "stars": 5,
+  "name": "Aaron M.",
+  "text": "Dough has that proper chew. Coming back for the burrata next week.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Dough has that proper chew"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 20,
+  "stars": 4,
+  "name": "Shreya G.",
+  "text": "Loved the basil pesto slice, slightly pricey for the size.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the basil pesto slice"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "slightly pricey for the size"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 22,
+  "stars": 5,
+  "name": "Karan V.",
+  "text": "10/10 would eat again",
+  "mood": "delighted",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 24,
+  "stars": 3,
+  "name": "Meera I.",
+  "text": "Music was so loud we had to shout across the table. Food okay.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Music was so loud"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "Food okay"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 26,
+  "stars": 5,
+  "name": "Rahul C.",
+  "text": "Ordered takeaway on a rainy evening, box was packed well and still hot when I got home.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "praise",
+    "quote": "still hot when I got home"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 28,
+  "stars": 4,
+  "name": "Zoya H.",
+  "text": "The tiramisu surprised me, didn't expect that from a pizza place.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "tiramisu surprised me"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 29,
+  "stars": 5,
+  "name": "Aditya L.",
+  "text": "Great value on the lunch combo, filled me up nicely.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Great value on the lunch combo"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 31,
+  "stars": 5,
+  "name": "Neha W.",
+  "text": "wood fired smell hits you at the door. pizza matched it",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "pizza matched it"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 32,
+  "stars": 4,
+  "name": "Sameer Q.",
+  "text": "Friendly crew and a decent quattro formaggi. No complaints really.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Friendly crew"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "decent quattro formaggi"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 34,
+  "stars": 5,
+  "name": "Divya S.",
+  "text": "Took my parents for their anniversary. Dad, who calls all pizza overrated, cleared his plate.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "cleared his plate"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 35,
+  "stars": 2,
+  "name": "Harsh P.",
+  "text": "Base was soggy in the middle and the toppings slid right off.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "Base was soggy in the middle"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 37,
+  "stars": 4,
+  "name": "Lakshmi R.",
+  "text": "Good food. A little wait at the door on weekends, plan for it.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good food"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "little wait at the door"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 39,
+  "stars": 5,
+  "name": "Chris D.",
+  "text": "Staff are super patient with indecisive people like me :)",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Staff are super patient"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 40,
+  "stars": 4,
+  "name": "Aisha K.",
+  "text": "ordered the veggie supreme, crisp and fresh, would repeat",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "crisp and fresh"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 42,
+  "stars": 5,
+  "name": "Manav T.",
+  "text": "Best crust in this part of town, honestly.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Best crust in this part of town"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 44,
+  "stars": 3,
+  "name": "Pooja E.",
+  "text": "It's alright. Bill came to more than I expected for three small pies.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "more than I expected"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 46,
+  "stars": 4,
+  "name": "Yash A.",
+  "text": "Clean tables, quick refills, tasty arrabbiata pasta.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Clean tables"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "quick refills"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "tasty arrabbiata pasta"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 47,
+  "stars": 5,
+  "name": "Ritika M.",
+  "text": "Celebrated a promotion here on Wednesday, everything from starters to dessert was yum.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "starters to dessert was yum"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 49,
+  "stars": 4,
+  "name": "Gaurav N.",
+  "text": "Got exactly what we asked for, including the no-olive half. Small thing but nice.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "exactly what we asked for"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 51,
+  "stars": 5,
+  "name": "Elena V.",
+  "text": "Proper Italian style pies, light and not greasy.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "light and not greasy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 53,
+  "stars": 2,
+  "name": "Suresh B.",
+  "text": "AC wasn't working and the place felt stuffy the whole meal.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "place felt stuffy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 55,
+  "stars": 4,
+  "name": "Nandini J.",
+  "text": "Cheesy, hot, filling. kids happy so i'm happy",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Cheesy, hot, filling"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 57,
+  "stars": 5,
+  "name": "Arjun K.",
+  "text": "Lovely evening, lovely pizza.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "lovely pizza"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Indiranagar",
+  "daysAgo": 59,
+  "stars": 4,
+  "name": "Simran O.",
+  "text": "Paneer tikka pizza was a fun twist, portion could be bigger.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "fun twist"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "portion could be bigger"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 0,
+  "stars": 4,
+  "name": "Abhinav R.",
+  "text": "Pizza was brilliant as always, but they sent a plain margherita instead of the mushroom one.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Pizza was brilliant as always"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "plain margherita instead of the mushroom"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 0,
+  "stars": 2,
+  "name": "Swati L.",
+  "text": "Two of our four items never showed up at the table and we were still billed until we pointed it out.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "items never showed up"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "still billed"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 2,
+  "stars": 4,
+  "name": "Joel P.",
+  "text": "Crust was fantastic. Shame the garlic bread we ordered was forgotten completely.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Crust was fantastic"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "garlic bread we ordered was forgotten"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Ira S.",
+  "text": "Loved the smoky bbq chicken, ate way too much.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the smoky bbq chicken"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 4,
+  "stars": 4,
+  "name": "Mohit G.",
+  "text": "yummy pepperoni, only thing is our cokes came as lemon sodas lol",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "yummy pepperoni"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "cokes came as lemon sodas"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 6,
+  "stars": 3,
+  "name": "Rhea D.",
+  "text": "Got someone else's order first. The staff swapped it but ours was lukewarm by then.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "Got someone else's order first"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "lukewarm by then"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 7,
+  "stars": 4,
+  "name": "Varun K.",
+  "text": "Amazing burrata pizza. The extra cheese we paid for wasn't on it though.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Amazing burrata pizza"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "extra cheese we paid for wasn't"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 9,
+  "stars": 4,
+  "name": "Tara B.",
+  "text": "Great flavours, great vibe. Takeaway bag was missing the dips, noticed only at home.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Great flavours"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "missing the dips"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 11,
+  "stars": 2,
+  "name": "Imran Z.",
+  "text": "Asked for no onions twice and it still came loaded with them.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "still came loaded with them"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 12,
+  "stars": 5,
+  "name": "Naina C.",
+  "text": "The hot honey pie is dangerous, I dream about it now.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "hot honey pie is dangerous"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 14,
+  "stars": 4,
+  "name": "Kunal M.",
+  "text": "Food is top class. Order got a bit muddled with the table next to us, sorted in ten mins.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Food is top class"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "muddled with the table next to us"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 15,
+  "stars": 3,
+  "name": "Diya A.",
+  "text": "we ordered thin crust and got pan. tasted good but not what we wanted",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "ordered thin crust and got pan"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "tasted good"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 17,
+  "stars": 4,
+  "name": "Siddharth V.",
+  "text": "Lovely wood fired taste, one pasta just never arrived before we had to leave for our movie.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Lovely wood fired taste"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "pasta just never arrived"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 19,
+  "stars": 4,
+  "name": "Maya H.",
+  "text": "Delicious as usual!! tiny note: half and half came as a full veg",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Delicious as usual"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "half and half came as a full veg"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 21,
+  "stars": 5,
+  "name": "Pranav J.",
+  "text": "Fresh basil, soft middle, crisp edge. Perfect.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "soft middle, crisp edge"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 22,
+  "stars": 4,
+  "name": "Anjali T.",
+  "text": "Really good quattro formaggi. They brought the wrong size first, a medium for a large.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Really good quattro formaggi"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "brought the wrong size first"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 24,
+  "stars": 2,
+  "name": "Rakesh N.",
+  "text": "Third visit in a row where something is missing from the order. This time the wings.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "something is missing from the order"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 25,
+  "stars": 4,
+  "name": "Leah F.",
+  "text": "Tasty pizza and nice people. dessert got skipped, had to remind them",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Tasty pizza"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "nice people"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "dessert got skipped"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 27,
+  "stars": 5,
+  "name": "Akash P.",
+  "text": "Sunday well spent, the sourdough base is unreal.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "sourdough base is unreal"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 29,
+  "stars": 4,
+  "name": "Bhavna S.",
+  "text": "Pizza gets full marks. Delivery had the wrong dip and no chilli flakes.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Pizza gets full marks"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "wrong dip and no chilli flakes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 30,
+  "stars": 5,
+  "name": "Om K.",
+  "text": "Order came out exactly right, all six items, for our team lunch.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "came out exactly right"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 32,
+  "stars": 5,
+  "name": "Sanya R.",
+  "text": "Margherita here is my comfort food at this point.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "my comfort food"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 33,
+  "stars": 4,
+  "name": "Deepak M.",
+  "text": "Good pizzas, a bit noisy on match night.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good pizzas"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "noisy on match night"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 35,
+  "stars": 5,
+  "name": "Olivia T.",
+  "text": "They remembered we wanted the pasta without mushrooms, no fuss at all.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "remembered we wanted the pasta without"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 37,
+  "stars": 5,
+  "name": "Hritik A.",
+  "text": "insane crust. insane.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "insane crust"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 38,
+  "stars": 3,
+  "name": "Kriti B.",
+  "text": "Decent meal but the wait for a table was long for a Thursday.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "Decent meal"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "wait for a table was long"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 40,
+  "stars": 4,
+  "name": "Naveen D.",
+  "text": "Takeaway was packed neatly with every dip we asked for.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "every dip we asked for"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 41,
+  "stars": 5,
+  "name": "Ayesha F.",
+  "text": "The truffle one is worth it. My flatmate agrees, and he is hard to please.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "truffle one is worth it"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 43,
+  "stars": 4,
+  "name": "Tushar G.",
+  "text": "Tasty food, friendly guy at the counter.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Tasty food"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "friendly guy at the counter"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 44,
+  "stars": 5,
+  "name": "Mitali H.",
+  "text": "Came after office around 9, still got a fresh hot pie and a smile.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "fresh hot pie"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 46,
+  "stars": 3,
+  "name": "Jatin W.",
+  "text": "They gave us one iced tea less, fixed quickly. Pizza was average that day.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "one iced tea less"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "Pizza was average"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 48,
+  "stars": 5,
+  "name": "Pallavi Y.",
+  "text": "Brought my book club here, we could not stop talking about the pesto.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "could not stop talking about the pesto"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 50,
+  "stars": 4,
+  "name": "George A.",
+  "text": "Proper bake on the base, would have liked more toppings.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Proper bake on the base"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 52,
+  "stars": 5,
+  "name": "Ruchi K.",
+  "text": "Everything landed on the table correct and together, which is rare with a group of nine.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "correct and together"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 53,
+  "stars": 4,
+  "name": "Sahil Z.",
+  "text": "nice. pricey but nice",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "pricey but nice"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 55,
+  "stars": 5,
+  "name": "Vaishnavi N.",
+  "text": "The garlic knots!! please never remove them from the menu",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "The garlic knots"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 57,
+  "stars": 4,
+  "name": "Kabir E.",
+  "text": "Reliable for a quick dinner before the late show.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Koramangala",
+  "daysAgo": 58,
+  "stars": 5,
+  "name": "Charu L.",
+  "text": "Such a good margherita, simple things done right.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Such a good margherita"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Harini V.",
+  "text": "Place was spotless when we walked in at lunch, even the floor under the tables.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Place was spotless"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 1,
+  "stars": 4,
+  "name": "Amit D.",
+  "text": "Tables wiped quickly between guests. Pizza was good too.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Tables wiped quickly"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Pizza was good too"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Nisha F.",
+  "text": "Washroom smelled fresh and had soap and towels, rare treat. Food lovely.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Washroom smelled fresh"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Food lovely"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 4,
+  "stars": 4,
+  "name": "Peter J.",
+  "text": "pepperoni with extra chilli, proper kick",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "proper kick"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 6,
+  "stars": 5,
+  "name": "Gayatri M.",
+  "text": "So much neater than a couple of months back. Whoever is in charge, well done.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "So much neater"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 7,
+  "stars": 3,
+  "name": "Ravi T.",
+  "text": "Pizza okay, service okay. Nothing to write home about.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "Pizza okay"
+   },
+   {
+    "id": "staff_service",
+    "kind": "mention",
+    "quote": "service okay"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 9,
+  "stars": 5,
+  "name": "Alisha B.",
+  "text": "Clean, airy, and my toddler's high seat was actually wiped down before we sat.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Clean, airy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 11,
+  "stars": 4,
+  "name": "Mukesh S.",
+  "text": "Good value for the family combo on a weekend.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Good value for the family combo"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 12,
+  "stars": 2,
+  "name": "Shalini K.",
+  "text": "Sticky menus and a table that still had crumbs from the last lot.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Sticky menus"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 14,
+  "stars": 5,
+  "name": "Devansh C.",
+  "text": "Open kitchen looks really hygienic, and the calzone was gorgeous.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Open kitchen looks really hygienic"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "calzone was gorgeous"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 16,
+  "stars": 4,
+  "name": "Fatima R.",
+  "text": "Quick service during the Saturday rush, was impressed.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Quick service during the Saturday rush"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 18,
+  "stars": 5,
+  "name": "Ujjwal P.",
+  "text": "great pizza great evening",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "great pizza"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 20,
+  "stars": 4,
+  "name": "Monica A.",
+  "text": "The restroom was clean even late at night. Arrabbiata a bit too spicy for me.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "restroom was clean"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "a bit too spicy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 22,
+  "stars": 5,
+  "name": "Ashwin G.",
+  "text": "Staff helped us push two tables together for a surprise party, no grumbling.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Staff helped us"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 23,
+  "stars": 4,
+  "name": "Bhoomi N.",
+  "text": "Loved the corn and jalapeno. Parking is a pain though.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the corn and jalapeno"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 25,
+  "stars": 3,
+  "name": "Lucas M.",
+  "text": "Food fine, delivery took over an hour on a Friday.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "mention",
+    "quote": "Food fine"
+   },
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "delivery took over an hour"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 27,
+  "stars": 5,
+  "name": "Radhika H.",
+  "text": "Nothing but praise for the thin crust here.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "the thin crust here"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 28,
+  "stars": 4,
+  "name": "Sourav D.",
+  "text": "Went for an early dinner, would return.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 29,
+  "stars": 5,
+  "name": "Trisha V.",
+  "text": "Chocolate calzone to finish. Trust me.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Chocolate calzone to finish"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 30,
+  "stars": 2,
+  "name": "Kartik J.",
+  "text": "Washroom was in a bad state, no water in the tap either.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Washroom was in a bad state"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 32,
+  "stars": 4,
+  "name": "Anu S.",
+  "text": "tasty margherita, kids finished every slice",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "tasty margherita"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 33,
+  "stars": 3,
+  "name": "Neil C.",
+  "text": "The floor near the counter was greasy and someone almost slipped. Pizza was nice.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "floor near the counter was greasy"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Pizza was nice"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 35,
+  "stars": 5,
+  "name": "Preeti W.",
+  "text": "Hand tossed bases done beautifully.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "done beautifully"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 36,
+  "stars": 2,
+  "name": "Vivek R.",
+  "text": "Dirty plates sat on the next table for half an hour, not a great look.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Dirty plates sat on the next table"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 38,
+  "stars": 4,
+  "name": "Simone L.",
+  "text": "Enjoyed our Tuesday lunch, the staff checked on us without hovering.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "checked on us without hovering"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 39,
+  "stars": 3,
+  "name": "Hemant K.",
+  "text": "There's a damp smell near the back seating. Please look into it.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "damp smell near the back seating"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 41,
+  "stars": 5,
+  "name": "Juhi P.",
+  "text": "Superb mushroom pizza, earthy and crisp.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Superb mushroom pizza"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 43,
+  "stars": 4,
+  "name": "Rajat B.",
+  "text": "Happy with the meal, slightly slow to bring the bill.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "slightly slow to bring the bill"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 45,
+  "stars": 3,
+  "name": "Saloni T.",
+  "text": "Tables hadn't been cleared, we stood around awkwardly till they did.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Tables hadn't been cleared"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 46,
+  "stars": 5,
+  "name": "Arnav M.",
+  "text": "My go to after badminton. Big, cheesy, happy.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Big, cheesy, happy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 48,
+  "stars": 4,
+  "name": "Ganesh I.",
+  "text": "Nice food. Prices are fair for the area.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Nice food"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Prices are fair"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 50,
+  "stars": 2,
+  "name": "Kiran D.",
+  "text": "Flies buzzing around the window table the entire time.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Flies buzzing around the window table"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 52,
+  "stars": 5,
+  "name": "Melissa R.",
+  "text": "the four cheese with honey drizzle, oh my",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "four cheese with honey drizzle"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 53,
+  "stars": 4,
+  "name": "Sumit A.",
+  "text": "Ordered for a house party, everything reached warm and intact.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "praise",
+    "quote": "reached warm and intact"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 55,
+  "stars": 4,
+  "name": "Deepti O.",
+  "text": "Pleasant spot and friendly people behind the counter.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "friendly people behind the counter"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 57,
+  "stars": 5,
+  "name": "Yusuf N.",
+  "text": "Honestly one of the better pies I've had this year.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "better pies I've had"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "The Slice Room",
+  "outlet": "Whitefield",
+  "daysAgo": 59,
+  "stars": 3,
+  "name": "Latha G.",
+  "text": "Crust was a little burnt on one side this time.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "a little burnt on one side"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Aparna S.",
+  "text": "The almond croissant is flaky heaven, and fairly priced too.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "almond croissant is flaky heaven"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "fairly priced too"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 1,
+  "stars": 4,
+  "name": "Nitin R.",
+  "text": "Lovely cappuccino. A bit steep for a small cup, if I'm honest.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Lovely cappuccino"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "A bit steep for a small cup"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Claire B.",
+  "text": "Breakfast combo is such a good deal. Eggs, toast, coffee, done.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "such a good deal"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 4,
+  "stars": 2,
+  "name": "Mansi K.",
+  "text": "Paid a lot for a sandwich that was mostly bread.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Paid a lot for a sandwich"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 5,
+  "stars": 5,
+  "name": "Tanmay J.",
+  "text": "warm pain au chocolat on a drizzly morning, bliss",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "warm pain au chocolat"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 8,
+  "stars": 4,
+  "name": "Ritu M.",
+  "text": "Good coffee and quiet corners to work from.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good coffee"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "quiet corners to work from"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 9,
+  "stars": 1,
+  "name": "Sagar V.",
+  "text": "I told them about my nut allergy and the pesto sandwich still had cashew in it. My throat started itching and I had to take a tablet.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "still had cashew in it"
+   }
+  ],
+  "serious": [
+   "Allergy"
+  ]
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 11,
+  "stars": 5,
+  "name": "Isha D.",
+  "text": "Generous chicken baguette, easily two meals for the money.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Generous chicken baguette"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "easily two meals for the money"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 13,
+  "stars": 3,
+  "name": "Arvind T.",
+  "text": "Quiche was good but the bill for two coffees and two slices made me blink.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Quiche was good"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "made me blink"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 15,
+  "stars": 5,
+  "name": "Sophie L.",
+  "text": "Best croque monsieur I've had outside of a holiday.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Best croque monsieur"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 17,
+  "stars": 4,
+  "name": "Hina Q.",
+  "text": "Reasonable prices for this neighbourhood and the lemon tart is excellent.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Reasonable prices"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "lemon tart is excellent"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 19,
+  "stars": 2,
+  "name": "Rohan W.",
+  "text": "Service charge added without a word. Check your bill.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Service charge added without a word"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 21,
+  "stars": 5,
+  "name": "Kamala N.",
+  "text": "My mum adored the madeleines and the staff packed a few extra carefully for her.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "adored the madeleines"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 23,
+  "stars": 4,
+  "name": "Varsha P.",
+  "text": "Nice flat white, friendly barista.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Nice flat white"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "friendly barista"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 24,
+  "stars": 5,
+  "name": "Jerome A.",
+  "text": "Happy hour on pastries after 7 is a steal of an idea for students.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Happy hour on pastries"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 26,
+  "stars": 4,
+  "name": "Aman G.",
+  "text": "the mushroom melt is really tasty. came on a tuesday, got a seat easily",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "mushroom melt is really tasty"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 28,
+  "stars": 3,
+  "name": "Nupur H.",
+  "text": "Cakes are lovely but a bit overpriced compared to last year.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Cakes are lovely"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "a bit overpriced"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 29,
+  "stars": 5,
+  "name": "Dev C.",
+  "text": "Butter, crunch, repeat. Those baguettes.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Those baguettes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 30,
+  "stars": 4,
+  "name": "Smita F.",
+  "text": "Sunday brunch was a treat, hot chocolate especially.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Sunday brunch was a treat"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 32,
+  "stars": 5,
+  "name": "Mathieu R.",
+  "text": "The bread tastes properly baked that morning.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "properly baked that morning"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 33,
+  "stars": 4,
+  "name": "Ankita B.",
+  "text": "Affordable little lunch, soup plus half sandwich. Liked it.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Affordable little lunch"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 35,
+  "stars": 3,
+  "name": "Rajesh Y.",
+  "text": "Coffee nice, pastries dry by evening. Too costly for day-old stuff.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "pastries dry by evening"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Too costly for day-old stuff"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 37,
+  "stars": 5,
+  "name": "Pia S.",
+  "text": "Raspberry danish!! so good i bought three to take home",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Raspberry danish"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 38,
+  "stars": 4,
+  "name": "Lokesh M.",
+  "text": "Value for money on the coffee refill offer, sat for two hours reading.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Value for money"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 40,
+  "stars": 2,
+  "name": "Shruti E.",
+  "text": "Prices have jumped and the portions have shrunk.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Prices have jumped"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 41,
+  "stars": 5,
+  "name": "Anirudh K.",
+  "text": "Had a birthday breakfast here, the French toast was custardy and brilliant.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "French toast was custardy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 43,
+  "stars": 4,
+  "name": "Nadia Z.",
+  "text": "Pretty little place, good onion soup.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Pretty little place"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good onion soup"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 44,
+  "stars": 2,
+  "name": "Vineet O.",
+  "text": "Charged extra for a splash of oat milk, more than the difference should be.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Charged extra for a splash"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 46,
+  "stars": 5,
+  "name": "Meghna L.",
+  "text": "Everything on the set menu was delicious and the price was very kind.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "set menu was delicious"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "price was very kind"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 48,
+  "stars": 4,
+  "name": "Stefan G.",
+  "text": "Good ham and cheese, though a little salty.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "a little salty"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 49,
+  "stars": 3,
+  "name": "Ramya D.",
+  "text": "Sandwich was fine. Not sure it's worth that much.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "Not sure it's worth that much"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 51,
+  "stars": 5,
+  "name": "Aakash N.",
+  "text": "Perfect place to take a first date, the eclairs did the talking, and it didn't cost a fortune.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "eclairs did the talking"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "didn't cost a fortune"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 52,
+  "stars": 4,
+  "name": "Ishita V.",
+  "text": "Loved the cinnamon roll, would come back.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the cinnamon roll"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 54,
+  "stars": 5,
+  "name": "Parth J.",
+  "text": "Great coffee at a fair rate, can't ask for more.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Great coffee"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "fair rate"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 55,
+  "stars": 3,
+  "name": "Celine M.",
+  "text": "Cute but cramped, we waited a bit for the order to be taken.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Cute but cramped"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "waited a bit"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 57,
+  "stars": 4,
+  "name": "Omkar P.",
+  "text": "Croissants are solid. Seating outside is nice in the evening, bill less so.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Croissants are solid"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Seating outside is nice"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "bill less so"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Indiranagar",
+  "daysAgo": 58,
+  "stars": 5,
+  "name": "Tina K.",
+  "text": "the chicken tartine was fresh and bright, lovely lunch",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "chicken tartine was fresh"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Sandeep R.",
+  "text": "Flaky croissants, strong coffee, happy Saturday.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Flaky croissants, strong coffee"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 1,
+  "stars": 1,
+  "name": "Priyanka M.",
+  "text": "Had the chicken mayo sandwich at lunch and was throwing up by evening. My friend who shared it felt ill too.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "throwing up by evening"
+   }
+  ],
+  "serious": [
+   "Someone may have fallen ill"
+  ]
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 2,
+  "stars": 4,
+  "name": "Ethan W.",
+  "text": "Calm place to finish some work, plug points near the window.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Calm place to finish some work"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 4,
+  "stars": 5,
+  "name": "Sunita A.",
+  "text": "They warmed the quiche properly and it was delicious.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "it was delicious"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 6,
+  "stars": 4,
+  "name": "Gautam S.",
+  "text": "nice banana bread, staff were sweet",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "nice banana bread"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "staff were sweet"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 8,
+  "stars": 5,
+  "name": "Ria T.",
+  "text": "Ordered a box of macarons for Diwali, packed so prettily and none cracked.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "praise",
+    "quote": "none cracked"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 10,
+  "stars": 3,
+  "name": "Manoj B.",
+  "text": "Latte was lukewarm. They remade it when I asked, so fine.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "Latte was lukewarm"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 12,
+  "stars": 4,
+  "name": "Charlotte D.",
+  "text": "Good tomato basil soup on a rainy Monday.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good tomato basil soup"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 14,
+  "stars": 5,
+  "name": "Aditi K.",
+  "text": "The girl at the counter remembered my usual, that made my morning.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "remembered my usual"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 16,
+  "stars": 4,
+  "name": "Prakash V.",
+  "text": "Decent sandwiches and reasonable rates.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Decent sandwiches"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "reasonable rates"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 18,
+  "stars": 2,
+  "name": "Neelam J.",
+  "text": "The washroom was out of tissue and the sink was blocked.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "sink was blocked"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 19,
+  "stars": 5,
+  "name": "Farah S.",
+  "text": "chocolate tart = perfection",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "chocolate tart = perfection"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 21,
+  "stars": 4,
+  "name": "Vishal C.",
+  "text": "Came around 4pm, not much left in the pastry case but what we got was good.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "what we got was good"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 23,
+  "stars": 5,
+  "name": "Leela P.",
+  "text": "A lovely breakfast with my grandmother, who is picky about her coffee and approved.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "lovely breakfast"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 25,
+  "stars": 3,
+  "name": "Alok G.",
+  "text": "Got a plain croissant when I asked for almond. Small mix-up.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "plain croissant when I asked for almond"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 27,
+  "stars": 5,
+  "name": "Megan H.",
+  "text": "Soft seats, soft music, great pain au raisin.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Soft seats, soft music"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "great pain au raisin"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 29,
+  "stars": 4,
+  "name": "Suraj N.",
+  "text": "Nice little spot, will try the crepes next.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 31,
+  "stars": 5,
+  "name": "Bindu R.",
+  "text": "The spinach feta puff is my new favourite thing.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "spinach feta puff"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 33,
+  "stars": 4,
+  "name": "Kunal D.",
+  "text": "Smooth ordering, everything arrived as asked.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "everything arrived as asked"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 34,
+  "stars": 5,
+  "name": "Amara O.",
+  "text": "Fresh bread, kind people, fair bill.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Fresh bread"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "kind people"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "fair bill"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 36,
+  "stars": 3,
+  "name": "Harshita L.",
+  "text": "Took a while to get our food even though it wasn't crowded.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Took a while to get our food"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 38,
+  "stars": 4,
+  "name": "Sanjay M.",
+  "text": "Good espresso. The tables are a bit small for laptops.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good espresso"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "tables are a bit small"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 40,
+  "stars": 5,
+  "name": "Niharika B.",
+  "text": "Ate the best strawberry danish of my life here on a whim.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "best strawberry danish"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 42,
+  "stars": 4,
+  "name": "Tom E.",
+  "text": "solid club sandwich, would order again",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "solid club sandwich"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 43,
+  "stars": 2,
+  "name": "Rashmi K.",
+  "text": "Cold brew tasted watered down and the muffin was stale.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "muffin was stale"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 45,
+  "stars": 5,
+  "name": "Girish T.",
+  "text": "Peaceful mornings here are the best part of my week.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Peaceful mornings"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 47,
+  "stars": 4,
+  "name": "Jasmine F.",
+  "text": "Loved the quiche lorraine, service was relaxed but attentive.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the quiche lorraine"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "relaxed but attentive"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 49,
+  "stars": 5,
+  "name": "Mayank S.",
+  "text": "They did a custom cake slice plate for our little celebration, so thoughtful.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "so thoughtful"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 50,
+  "stars": 4,
+  "name": "Reema A.",
+  "text": "Sandwiches are fresh. Coffee could be hotter.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "Coffee could be hotter"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 52,
+  "stars": 5,
+  "name": "Nikita G.",
+  "text": "Buttery, warm, gone in seconds.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Buttery, warm"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 53,
+  "stars": 3,
+  "name": "Abhay R.",
+  "text": "Okay visit. The place was rather noisy with a meeting going on nearby.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "rather noisy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 55,
+  "stars": 4,
+  "name": "Sneha V.",
+  "text": "pleasant, clean, good value for a coffee and bun",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "pleasant, clean"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "good value"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 56,
+  "stars": 5,
+  "name": "Francis J.",
+  "text": "A proper baguette with butter and jam, so simple and so right.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "proper baguette with butter"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 58,
+  "stars": 4,
+  "name": "Keerthi N.",
+  "text": "Enjoyed the hot chocolate, very rich.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Enjoyed the hot chocolate"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "HSR Layout",
+  "daysAgo": 59,
+  "stars": 5,
+  "name": "Uday P.",
+  "text": "Staff greeted us warmly and the tart was excellent.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "greeted us warmly"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "tart was excellent"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 0,
+  "stars": 2,
+  "name": "Aarav M.",
+  "text": "Sat for twenty minutes before anyone even looked at our table.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "twenty minutes before anyone even looked"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Isabelle K.",
+  "text": "Gorgeous terrace and a perfect almond financier.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Gorgeous terrace"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "perfect almond financier"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 2,
+  "stars": 4,
+  "name": "Shweta R.",
+  "text": "Food was lovely, though the coffee arrived long after we'd finished eating.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Food was lovely"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "coffee arrived long after"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Nakul D.",
+  "text": "No long wait this time, coffee in five minutes flat.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "No long wait this time"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 5,
+  "stars": 3,
+  "name": "Preethi S.",
+  "text": "Slow. Very slow. Good tart though.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Slow. Very slow"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good tart though"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 6,
+  "stars": 4,
+  "name": "Rustom B.",
+  "text": "Croque madame was rich and runny, just how I like it.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Croque madame was rich and runny"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 8,
+  "stars": 2,
+  "name": "Ankur J.",
+  "text": "Had to walk to the counter twice to remind them about our sandwiches.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "walk to the counter twice"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 10,
+  "stars": 5,
+  "name": "Devika P.",
+  "text": "Our waiter was attentive and funny, made the afternoon.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "waiter was attentive and funny"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 11,
+  "stars": 4,
+  "name": "Harish G.",
+  "text": "Nice pastries, but weekend service crawls.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Nice pastries"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "weekend service crawls"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 13,
+  "stars": 5,
+  "name": "Mira C.",
+  "text": "The pistachio croissant deserves its own fan club.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "pistachio croissant deserves"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 14,
+  "stars": 2,
+  "name": "Kevin T.",
+  "text": "Forty five minutes for a salad and a soup during a work lunch. Had to pack it.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Forty five minutes for a salad"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 16,
+  "stars": 4,
+  "name": "Aanya V.",
+  "text": "Pretty interiors, great place for photos.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Pretty interiors"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 18,
+  "stars": 5,
+  "name": "Sameera N.",
+  "text": "Quick, warm welcome even on a packed Sunday.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Quick, warm welcome"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 19,
+  "stars": 3,
+  "name": "Ashok L.",
+  "text": "Understaffed, I think. One person running around for the whole floor, orders piling up.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "One person running around"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 21,
+  "stars": 4,
+  "name": "Ruhi A.",
+  "text": "lemon tart was zingy and fresh",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "lemon tart was zingy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 22,
+  "stars": 3,
+  "name": "Danish F.",
+  "text": "Took ages to get the bill, we nearly missed our cab.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Took ages to get the bill"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 24,
+  "stars": 5,
+  "name": "Gauri M.",
+  "text": "Came for a slow Sunday and the onion soup was deeply comforting.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "onion soup was deeply comforting"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 25,
+  "stars": 4,
+  "name": "Vivaan K.",
+  "text": "Tasty quiche. Seats by the road get dusty.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Tasty quiche"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "get dusty"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 27,
+  "stars": 2,
+  "name": "Payal H.",
+  "text": "Waited so long for two cappuccinos that my friend gave up and left.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Waited so long for two cappuccinos"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 29,
+  "stars": 5,
+  "name": "Noel S.",
+  "text": "Exactly the Parisian mood I wanted, butter everywhere.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "butter everywhere"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 30,
+  "stars": 3,
+  "name": "Tanya B.",
+  "text": "Lovely food spoiled a bit by the slow table service.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Lovely food"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "slow table service"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 31,
+  "stars": 5,
+  "name": "Raghav P.",
+  "text": "Served promptly and with a smile, even at closing time.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Served promptly and with a smile"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 33,
+  "stars": 4,
+  "name": "Ipsita D.",
+  "text": "Good brunch. Expect to wait on Saturdays, honestly.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good brunch"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Expect to wait on Saturdays"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 34,
+  "stars": 5,
+  "name": "Armaan Z.",
+  "text": "Ham baguette was crisp outside, soft inside. Superb.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "crisp outside, soft inside"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 35,
+  "stars": 2,
+  "name": "Sucheta R.",
+  "text": "Nobody came to take our order until I waved twice.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "until I waved twice"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 37,
+  "stars": 4,
+  "name": "Benjamin C.",
+  "text": "Charming old building, nice breeze on the terrace.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "nice breeze on the terrace"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 38,
+  "stars": 5,
+  "name": "Kanika T.",
+  "text": "The staff were so quick today I barely opened my book.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "staff were so quick"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 40,
+  "stars": 3,
+  "name": "Mahesh W.",
+  "text": "Coffee good, wait not so good. Half an hour for an omelette.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Coffee good"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "Half an hour for an omelette"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 42,
+  "stars": 5,
+  "name": "Oishi G.",
+  "text": "opera cake!! layers so neat, taste so deep",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "opera cake"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 43,
+  "stars": 4,
+  "name": "Sachin E.",
+  "text": "Good sandwiches, slightly high on price.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good sandwiches"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "slightly high on price"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 45,
+  "stars": 2,
+  "name": "Farida M.",
+  "text": "Our food came one plate at a time over half an hour, so we never ate together.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "one plate at a time over half"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 46,
+  "stars": 5,
+  "name": "Nirmal J.",
+  "text": "Celebrated with friends and they handled our big noisy group gracefully.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "handled our big noisy group gracefully"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 48,
+  "stars": 4,
+  "name": "Aditya V.",
+  "text": "The queue at the counter barely moves in the mornings, but the croissants make up for it.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "queue at the counter barely moves"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "croissants make up for it"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 50,
+  "stars": 5,
+  "name": "Lara D.",
+  "text": "Wonderful pear tart, one of my favourite corners of the city.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Wonderful pear tart"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 51,
+  "stars": 3,
+  "name": "Kishore N.",
+  "text": "Pancakes were nice. Refill of water had to be asked three times.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Pancakes were nice"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "asked three times"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 53,
+  "stars": 4,
+  "name": "Sanaa Q.",
+  "text": "Relaxed afternoon, good earl grey and scones.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good earl grey and scones"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 54,
+  "stars": 5,
+  "name": "Vidya S.",
+  "text": "Macarons were delicate and not too sweet.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Macarons were delicate"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 56,
+  "stars": 2,
+  "name": "Rohit A.",
+  "text": "Honestly the service here needs help, we were forgotten for ages.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "forgotten for ages"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 57,
+  "stars": 4,
+  "name": "Emma R.",
+  "text": "Sunny table, great salad, happy me.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "great salad"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Café Baguette",
+  "outlet": "Lavelle Road",
+  "daysAgo": 59,
+  "stars": 5,
+  "name": "Jai P.",
+  "text": "Classy spot for a client meeting, coffee was excellent.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "coffee was excellent"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 0,
+  "stars": 5,
+  "name": "Arjun S.",
+  "text": "Smash burger with crispy edges, exactly as it should be. Served in minutes.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "crispy edges"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Served in minutes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 1,
+  "stars": 5,
+  "name": "Kriti N.",
+  "text": "They got our four different custom orders spot on.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "four different custom orders spot on"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 2,
+  "stars": 4,
+  "name": "Rehan M.",
+  "text": "good burger, fries could be crisper",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "fries could be crisper"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 4,
+  "stars": 5,
+  "name": "Sana I.",
+  "text": "Super friendly team, they even checked if my kid wanted it without sauce.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Super friendly team"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 5,
+  "stars": 5,
+  "name": "Vinay K.",
+  "text": "Double patty with jalapeños. Chef's kiss.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Double patty with jalapeños"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 7,
+  "stars": 5,
+  "name": "Deborah L.",
+  "text": "Fast, hot, and everything I asked for was in the bag.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Fast, hot"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "everything I asked for was in the bag"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 9,
+  "stars": 4,
+  "name": "Mohan R.",
+  "text": "Great shakes, a little loud inside on Friday evening.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Great shakes"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "a little loud inside"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 10,
+  "stars": 5,
+  "name": "Shilpa O.",
+  "text": "Honestly the fries alone are worth the drive out.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "fries alone are worth the drive"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 12,
+  "stars": 5,
+  "name": "Tarun B.",
+  "text": "Best burger stop on my way home from work, never disappointed.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Best burger stop"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 14,
+  "stars": 5,
+  "name": "Anika G.",
+  "text": "The counter staff are cheerful every single time.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "counter staff are cheerful"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 15,
+  "stars": 3,
+  "name": "Pritam D.",
+  "text": "Burger was okay but the bun was a bit dry that night.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "bun was a bit dry"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 17,
+  "stars": 5,
+  "name": "Zaid H.",
+  "text": "Juicy!! and the cheese pull, wow",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "the cheese pull, wow"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 19,
+  "stars": 4,
+  "name": "Sunil V.",
+  "text": "Quick lunch for our office gang, no mix ups.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "no mix ups"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 20,
+  "stars": 5,
+  "name": "Maria P.",
+  "text": "Loved the onion rings, loved the smile at the till even more.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Loved the onion rings"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "smile at the till"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 22,
+  "stars": 5,
+  "name": "Chirag T.",
+  "text": "Not a single wait worth mentioning, and it was match night.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Not a single wait"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 24,
+  "stars": 4,
+  "name": "Ila J.",
+  "text": "Veg smash is surprisingly good, would recommend to friends.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Veg smash is surprisingly good"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 26,
+  "stars": 5,
+  "name": "Rishabh C.",
+  "text": "Order number called in under eight minutes, food piping hot.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "under eight minutes"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "food piping hot"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 28,
+  "stars": 5,
+  "name": "Nalini F.",
+  "text": "My son's birthday treat, they added a candle to the sundae!",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "added a candle to the sundae"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 29,
+  "stars": 2,
+  "name": "Akhil M.",
+  "text": "Sat too long waiting on a delivery that came cold.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "delivery that came cold"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 30,
+  "stars": 5,
+  "name": "Kavita A.",
+  "text": "Patty had that caramelised crust, proper stuff.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "caramelised crust"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 32,
+  "stars": 5,
+  "name": "Joshua N.",
+  "text": "Asked for extra pickles and got a generous pile. Nice.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "got a generous pile"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 34,
+  "stars": 5,
+  "name": "Snehal B.",
+  "text": "So quick and polite, even with a long line.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "So quick and polite"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 35,
+  "stars": 4,
+  "name": "Hari S.",
+  "text": "Tasty burgers, price is fair.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Tasty burgers"
+   },
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "price is fair"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 37,
+  "stars": 5,
+  "name": "Amrita W.",
+  "text": "The peri peri fries are addictive, ordered a second round.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "peri peri fries are addictive"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 39,
+  "stars": 5,
+  "name": "Faisal R.",
+  "text": "Everything right, everything fresh. Great crew.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "everything fresh"
+   },
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Great crew"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 40,
+  "stars": 4,
+  "name": "Jhanvi K.",
+  "text": "Nice clean counter and good classic cheeseburger.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "Nice clean counter"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good classic cheeseburger"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 42,
+  "stars": 5,
+  "name": "Vikrant P.",
+  "text": "We ordered eleven items for movie night and not one was wrong.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "not one was wrong"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 44,
+  "stars": 5,
+  "name": "Ruth D.",
+  "text": "staff helped me pick, ended up with the bacon one, amazing",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "staff helped me pick"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "the bacon one, amazing"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 45,
+  "stars": 3,
+  "name": "Naman G.",
+  "text": "Decent, though my shake took a while to show up.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "took a while to show up"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 47,
+  "stars": 5,
+  "name": "Lavanya T.",
+  "text": "Sauce is the star, kept it off the napkins barely.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Sauce is the star"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 49,
+  "stars": 5,
+  "name": "Sumeet H.",
+  "text": "Zero fuss, hot food, done. Love this place.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "hot food"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 51,
+  "stars": 4,
+  "name": "Andrea V.",
+  "text": "Good portion, filling meal after the gym.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Good portion"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 52,
+  "stars": 5,
+  "name": "Girija M.",
+  "text": "They swapped my drink without a second's argument, very gracious.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "very gracious"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 54,
+  "stars": 5,
+  "name": "Ayaan S.",
+  "text": "crispy chicken burger is crunchy all the way through",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "crispy chicken burger is crunchy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 56,
+  "stars": 5,
+  "name": "Poonam L.",
+  "text": "Took my whole cricket team, fed quickly and correctly.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "fed quickly"
+   },
+   {
+    "id": "stock_items_orders",
+    "kind": "praise",
+    "quote": "quickly and correctly"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 57,
+  "stars": 4,
+  "name": "Dhruv A.",
+  "text": "Solid as ever.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Whitefield",
+  "daysAgo": 59,
+  "stars": 5,
+  "name": "Mehul J.",
+  "text": "Such a consistent kitchen, my fifth visit this season.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "consistent kitchen"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 0,
+  "stars": 4,
+  "name": "Aditi R.",
+  "text": "Smash patties are nice and thin with crunchy bits.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "nice and thin with crunchy bits"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 2,
+  "stars": 5,
+  "name": "Sahana K.",
+  "text": "Cheese fries and a chocolate shake, perfect Thursday.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "perfect Thursday"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 3,
+  "stars": 3,
+  "name": "Kunal B.",
+  "text": "Burger good, place was packed and sweaty. Fans needed.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Burger good"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "packed and sweaty"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 4,
+  "stars": 1,
+  "name": "Deepa N.",
+  "text": "My card was charged twice for one meal and nobody at the counter could tell me when I'd get the second amount back.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "complaint",
+    "quote": "charged twice for one meal"
+   }
+  ],
+  "serious": [
+   "Money taken wrongly"
+  ]
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 6,
+  "stars": 5,
+  "name": "Mark T.",
+  "text": "that double smash... unreal",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "double smash... unreal"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 8,
+  "stars": 4,
+  "name": "Yamini S.",
+  "text": "Staff were quick even at 10pm.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Staff were quick"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 10,
+  "stars": 5,
+  "name": "Rohan C.",
+  "text": "The student meal is great value, burger plus fries plus drink.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "student meal is great value"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 12,
+  "stars": 2,
+  "name": "Ishani P.",
+  "text": "Got a chicken burger instead of paneer. I'm vegetarian, so that was annoying.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "chicken burger instead of paneer"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 14,
+  "stars": 4,
+  "name": "Varun M.",
+  "text": "Tasty stuff, buns toasted right.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "buns toasted right"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 16,
+  "stars": 5,
+  "name": "Preet G.",
+  "text": "Came after a long shift and left a very happy human.",
+  "mood": "delighted",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 18,
+  "stars": 3,
+  "name": "Smriti D.",
+  "text": "Fries were limp. Burger made up for it.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "Fries were limp"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 20,
+  "stars": 4,
+  "name": "Neeraj V.",
+  "text": "good crowd, good music, good burger",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "good music"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good burger"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 22,
+  "stars": 5,
+  "name": "Aisha B.",
+  "text": "The mushroom swiss is criminally underrated.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "mushroom swiss is criminally underrated"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 24,
+  "stars": 4,
+  "name": "Kedar J.",
+  "text": "Quick bite before the concert, no issues at all.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 26,
+  "stars": 5,
+  "name": "Tanisha A.",
+  "text": "Friendly folks at the window, they remembered my name!",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Friendly folks at the window"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 27,
+  "stars": 4,
+  "name": "Liam O.",
+  "text": "Burgers hit the spot, onion rings a bit oily.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "onion rings a bit oily"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 29,
+  "stars": 5,
+  "name": "Manish H.",
+  "text": "Fresh, hot, and no soggy bun in sight.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "no soggy bun in sight"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 31,
+  "stars": 4,
+  "name": "Sharanya E.",
+  "text": "Nice place to hang with college friends on a budget.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "on a budget"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 32,
+  "stars": 5,
+  "name": "Imtiaz K.",
+  "text": "Loved how juicy it was, sauce dripping everywhere.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "how juicy it was"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 34,
+  "stars": 3,
+  "name": "Ridhi M.",
+  "text": "Average experience this time, the queue was long.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "queue was long"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 36,
+  "stars": 4,
+  "name": "Aseem T.",
+  "text": "The lamb burger was flavourful and not too heavy.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "lamb burger was flavourful"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 38,
+  "stars": 5,
+  "name": "Nora S.",
+  "text": "my go-to cheat meal, never misses",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "never misses"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 40,
+  "stars": 4,
+  "name": "Balaji R.",
+  "text": "Polite staff, decent food, clean enough.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Polite staff"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "decent food"
+   },
+   {
+    "id": "cleanliness_ambience",
+    "kind": "praise",
+    "quote": "clean enough"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 42,
+  "stars": 5,
+  "name": "Gitika V.",
+  "text": "Truly the best shakes, thick like proper ones.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "best shakes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 43,
+  "stars": 2,
+  "name": "Siddhi P.",
+  "text": "Table was greasy and nobody wiped it even after asking.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "cleanliness_ambience",
+    "kind": "complaint",
+    "quote": "Table was greasy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 45,
+  "stars": 5,
+  "name": "Armaan J.",
+  "text": "Spicy smash has a real punch, loved it.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "real punch"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 46,
+  "stars": 4,
+  "name": "Hansa D.",
+  "text": "Service was fast, patty slightly overdone for me.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Service was fast"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "complaint",
+    "quote": "slightly overdone"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 48,
+  "stars": 5,
+  "name": "Elliot B.",
+  "text": "Ordered at the counter, seated, eating in ten minutes. Brilliant.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "eating in ten minutes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 49,
+  "stars": 4,
+  "name": "Kashish N.",
+  "text": "Solid burger for the money.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "for the money"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 51,
+  "stars": 3,
+  "name": "Ramesh A.",
+  "text": "Fine. Forgot my extra sauce but it was okay.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "stock_items_orders",
+    "kind": "complaint",
+    "quote": "Forgot my extra sauce"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 53,
+  "stars": 5,
+  "name": "Trupti G.",
+  "text": "Crunchy slaw on the chicken one is a great idea.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Crunchy slaw"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 55,
+  "stars": 4,
+  "name": "Dinesh L.",
+  "text": "Weekend treat for the kids, they licked the wrappers clean.",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 56,
+  "stars": 5,
+  "name": "Priyam S.",
+  "text": "Hot off the griddle and you can taste it.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Hot off the griddle"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 58,
+  "stars": 4,
+  "name": "Alina F.",
+  "text": "Good, not great, but I'd come again!",
+  "mood": "happy",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "Koramangala",
+  "daysAgo": 59,
+  "stars": 5,
+  "name": "Sparsh M.",
+  "text": "cheesy goodness, 5 stars from me",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "cheesy goodness"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 0,
+  "stars": 2,
+  "name": "Ashwini R.",
+  "text": "Delivery took ninety minutes on a Sunday night, burgers stone cold.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Delivery took ninety minutes"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 2,
+  "stars": 4,
+  "name": "Karthik S.",
+  "text": "Burger tasted great even though the bag arrived squashed.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Burger tasted great"
+   },
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "bag arrived squashed"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 3,
+  "stars": 5,
+  "name": "Nimisha T.",
+  "text": "Ate in, straight off the grill, fantastic.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "straight off the grill, fantastic"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 5,
+  "stars": 2,
+  "name": "Rahul P.",
+  "text": "Shake leaked all over the fries. Packaging needs a rethink.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Shake leaked all over the fries"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 6,
+  "stars": 4,
+  "name": "Sangeeta M.",
+  "text": "Lovely patties, delivery was a bit late during the rain.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Lovely patties"
+   },
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "delivery was a bit late"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 9,
+  "stars": 5,
+  "name": "Keith D.",
+  "text": "The classic smash is the real deal.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "classic smash is the real deal"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 11,
+  "stars": 1,
+  "name": "Bharat K.",
+  "text": "Order arrived an hour and a half after I placed it, soggy and sad.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "arrived an hour and a half after"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 13,
+  "stars": 4,
+  "name": "Vandana J.",
+  "text": "really tasty! only the fries were cold by the time they reached us",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "really tasty"
+   },
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "fries were cold by the time"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 15,
+  "stars": 5,
+  "name": "Siddharth N.",
+  "text": "Picked up myself after badminton, juicy and hot.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "juicy and hot"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 17,
+  "stars": 3,
+  "name": "Meenal G.",
+  "text": "Food is nice when eaten there, more so than at home.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Food is nice"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 19,
+  "stars": 4,
+  "name": "Omar A.",
+  "text": "Great flavour on the peri chicken burger.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Great flavour"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 21,
+  "stars": 2,
+  "name": "Divyansh C.",
+  "text": "Box was crushed, sauce everywhere inside the bag.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Box was crushed"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 23,
+  "stars": 5,
+  "name": "Shalu V.",
+  "text": "Friendly staff and a mean paneer smash.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Friendly staff"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "mean paneer smash"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 25,
+  "stars": 3,
+  "name": "Kartik B.",
+  "text": "Tracked my delivery for ages, rider waited for the food at the shop.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Tracked my delivery for ages"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 27,
+  "stars": 5,
+  "name": "Rina H.",
+  "text": "Onion jam burger, please keep it forever.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Onion jam burger"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 29,
+  "stars": 4,
+  "name": "Aakanksha L.",
+  "text": "Solid dinner, would dine in next time.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Solid dinner"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 30,
+  "stars": 2,
+  "name": "Mithun E.",
+  "text": "Delivered late and the buns had gone completely soft.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Delivered late"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 32,
+  "stars": 5,
+  "name": "Jessica R.",
+  "text": "Crisp edges, melty cheese, great pickles.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Crisp edges, melty cheese"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 34,
+  "stars": 4,
+  "name": "Sudhir P.",
+  "text": "The burgers are yummy, table service a touch slow.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "burgers are yummy"
+   },
+   {
+    "id": "staff_service",
+    "kind": "complaint",
+    "quote": "table service a touch slow"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 36,
+  "stars": 3,
+  "name": "Ankit W.",
+  "text": "Tasty as usual but it came cold to my flat, which is only ten minutes away.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Tasty as usual"
+   },
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "came cold to my flat"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 38,
+  "stars": 5,
+  "name": "Pranjal D.",
+  "text": "Brought my cousins visiting from Pune, big hit all round.",
+  "mood": "delighted",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 40,
+  "stars": 4,
+  "name": "Shabnam Z.",
+  "text": "good veg options and nice fries",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "good veg options"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 42,
+  "stars": 2,
+  "name": "Nitesh S.",
+  "text": "Paper bag torn at the bottom, drink arrived half empty.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "drink arrived half empty"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 44,
+  "stars": 5,
+  "name": "Clara M.",
+  "text": "Excellent burger, excellent company, excellent Saturday.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Excellent burger"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 46,
+  "stars": 3,
+  "name": "Yogesh T.",
+  "text": "Home delivery was slow again, nearly an hour.",
+  "mood": "mixed",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Home delivery was slow again"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 47,
+  "stars": 4,
+  "name": "Disha K.",
+  "text": "Liked the smoky mayo a lot.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Liked the smoky mayo"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 49,
+  "stars": 5,
+  "name": "Aryan B.",
+  "text": "Dine in here is quick and the food is hot.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "staff_service",
+    "kind": "praise",
+    "quote": "Dine in here is quick"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "food is hot"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 51,
+  "stars": 2,
+  "name": "Komal N.",
+  "text": "Waited forever for the rider, then the burger had slid apart in the box.",
+  "mood": "let down",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "Waited forever for the rider"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 53,
+  "stars": 5,
+  "name": "Rudra V.",
+  "text": "Stellar smash, properly seasoned.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "properly seasoned"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 54,
+  "stars": 4,
+  "name": "Mallika A.",
+  "text": "Cheap and cheerful lunch, liked the lemonade.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Cheap and cheerful"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 55,
+  "stars": 1,
+  "name": "Navin G.",
+  "text": "Cold burger, cold fries, very late. Skipping delivery from now.",
+  "mood": "angry",
+  "topics": [
+   {
+    "id": "delivery_ops",
+    "kind": "complaint",
+    "quote": "very late"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 56,
+  "stars": 4,
+  "name": "Esha R.",
+  "text": "Portions are generous and the patty is juicy.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "pricing_trust",
+    "kind": "praise",
+    "quote": "Portions are generous"
+   },
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "patty is juicy"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 57,
+  "stars": 5,
+  "name": "Kevin J.",
+  "text": "yum yum yum",
+  "mood": "delighted",
+  "topics": [],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 58,
+  "stars": 4,
+  "name": "Tejas M.",
+  "text": "Good food after a late cricket session.",
+  "mood": "happy",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "Good food"
+   }
+  ],
+  "serious": []
+ },
+ {
+  "brand": "Patty Club",
+  "outlet": "HSR Layout",
+  "daysAgo": 59,
+  "stars": 5,
+  "name": "Anagha S.",
+  "text": "The kids voted the cheese burger the winner of the week.",
+  "mood": "delighted",
+  "topics": [
+   {
+    "id": "food_drinks",
+    "kind": "praise",
+    "quote": "winner of the week"
+   }
+  ],
+  "serious": []
+ }
+]

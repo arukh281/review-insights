@@ -5,7 +5,7 @@ import {
   encryptToken,
   exchangeBusinessCodeForTokens,
 } from "@/lib/googleAuth";
-import { syncLocationsForLink } from "@/lib/googleBusinessProfile";
+import { syncListings } from "@/lib/google/sync";
 import { getOwnerSessionFromRequest } from "@/lib/ownerSession";
 
 const GOOGLE_USERINFO_ENDPOINT =
@@ -20,13 +20,13 @@ export async function GET(req: NextRequest) {
   if (error) {
     console.error("Google OAuth error", error);
     return NextResponse.redirect(
-      new URL(`/admin?gbp_error=${encodeURIComponent(error)}`, req.url)
+      new URL(`/app/settings?google_error=${encodeURIComponent(error)}`, req.url)
     );
   }
 
   if (!code || !state) {
     return NextResponse.redirect(
-      new URL("/admin?gbp_error=missing_code", req.url)
+      new URL("/app/settings?google_error=missing_code", req.url)
     );
   }
 
@@ -37,7 +37,7 @@ export async function GET(req: NextRequest) {
       cookieState: stateCookie,
     });
     return NextResponse.redirect(
-      new URL("/admin?gbp_error=invalid_state", req.url)
+      new URL("/app/settings?google_error=invalid_state", req.url)
     );
   }
 
@@ -115,13 +115,13 @@ export async function GET(req: NextRequest) {
     }
 
     try {
-      await syncLocationsForLink(link.id);
+      await syncListings(link.id);
     } catch (err) {
       console.error("Failed to sync locations after OAuth callback", err);
     }
 
     const res = NextResponse.redirect(
-      new URL("/admin?gbp_connected=1", req.url)
+      new URL("/app/settings?google=connected", req.url)
     );
     res.cookies.set("google_oauth_state", "", {
       httpOnly: true,
@@ -135,7 +135,7 @@ export async function GET(req: NextRequest) {
   } catch (err) {
     console.error("Error in Google OAuth callback", err);
     return NextResponse.redirect(
-      new URL("/admin?gbp_error=callback_failed", req.url)
+      new URL("/app/settings?google_error=callback_failed", req.url)
     );
   }
 }

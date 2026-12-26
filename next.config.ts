@@ -12,6 +12,23 @@ const tailwindCssStylesheet = path.join(
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  poweredByHeader: false,
+  experimental: { serverActions: { bodySizeLimit: "6mb" } },
+  async redirects() {
+    return [{ source: "/admin/:path*", destination: "/app", permanent: false }];
+  },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        ],
+      },
+    ];
+  },
   turbopack: {
     resolveAlias: {
       tailwindcss: tailwindCssStylesheet,

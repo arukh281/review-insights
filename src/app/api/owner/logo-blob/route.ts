@@ -21,12 +21,11 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "Bad request" }, { status: 400 });
   }
 
-  const user = await prisma.user.findUnique({
-    where: { id: auth.session.userId },
-    include: { business: true },
+  const owned = await prisma.business.findFirst({
+    where: { ownerId: auth.session.userId, logoUrl: ref },
+    select: { id: true },
   });
-  const stored = user?.business?.logoUrl ?? null;
-  if (stored !== ref) {
+  if (!owned) {
     return NextResponse.json({ error: "Forbidden" }, { status: 403 });
   }
 

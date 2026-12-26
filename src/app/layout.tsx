@@ -1,36 +1,20 @@
-import type { Metadata } from "next";
-import { IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Figtree } from "next/font/google";
 import "./globals.css";
 
-const plexSans = IBM_Plex_Sans({
-  weight: ["400", "500", "600"],
-  subsets: ["latin"],
-  variable: "--font-sans",
-});
-
-const plexMono = IBM_Plex_Mono({
-  weight: ["400", "500"],
-  subsets: ["latin"],
-  variable: "--font-mono",
-});
+const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
-  title: "Review Insights",
-  description: "Reviews, signals, and operations",
+  title: { default: "GuestWhat", template: "%s | GuestWhat" },
+  description: "Reads your guest reviews and shows what to fix first at every outlet.",
+  robots: { index: false },
 };
+export const viewport: Viewport = { themeColor: "#ffc93c" };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${plexSans.variable} ${plexMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="en" className={figtree.variable}>
+      <body>{children}</body>
     </html>
   );
 }

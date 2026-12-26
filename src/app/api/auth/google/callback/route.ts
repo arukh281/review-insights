@@ -95,7 +95,7 @@ export async function GET(req: NextRequest) {
       googleSub: user.googleSub,
     });
 
-    const res = NextResponse.redirect(new URL("/admin", req.url));
+    const res = NextResponse.redirect(new URL("/app", req.url));
     attachOwnerSessionCookie(res, jwt, req);
     res.cookies.set("app_oauth_state", "", {
       httpOnly: true,

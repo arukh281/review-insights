@@ -1,51 +1,29 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { reviewLogoImgSrc } from "@/lib/blobLogoRef";
-import { prisma } from "@/lib/prisma";
-import { ReviewClient } from "./ReviewClient";
+import { brandForToken } from "@/lib/guestForm";
+import { consentText } from "@/lib/guests";
+import { GuestForm } from "./GuestForm";
 
-function isTokenActive(row: {
-  revokedAt: Date | null;
-  expiresAt: Date | null;
-}): boolean {
-  if (row.revokedAt) return false;
-  if (row.expiresAt && row.expiresAt.getTime() <= Date.now()) return false;
-  return true;
+type Props = { params: Promise<{ token: string }>; searchParams: Promise<{ outlet?: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const brand = await brandForToken((await params).token);
+  return { title: { absolute: brand ? `How was ${brand.name}?` : "Link not found" } };
 }
 
-export default async function ReviewPage({
-  params,
-}: {
-  params: Promise<{ token: string }>;
-}) {
+export default async function ReviewPage({ params, searchParams }: Props) {
   const { token } = await params;
-  if (!token) notFound();
-
-  const row = await prisma.reviewToken.findUnique({
-    where: { token },
-    include: {
-      business: {
-        include: {
-          locations: { orderBy: { sortOrder: "asc" } },
-        },
-      },
-    },
-  });
-
-  if (!row || !isTokenActive(row)) {
-    notFound();
-  }
-
+  const brand = await brandForToken(token);
+  if (!brand || brand.outlets.length === 0) notFound();
+  const { outlet } = await searchParams;
   return (
-    <ReviewClient
+    <GuestForm
       token={token}
-      business={{
-        displayName: row.business.displayName,
-        logoUrl: reviewLogoImgSrc(row.business.logoUrl, token),
-      }}
-      locations={row.business.locations.map((l) => ({
-        id: l.id,
-        name: l.name,
-      }))}
+      brand={brand.name}
+      logoSrc={brand.logoSrc}
+      outlets={brand.outlets.map(({ id, name }) => ({ id, name }))}
+      startOutlet={brand.outlets.find((o) => o.id === outlet)?.id ?? (brand.outlets.length === 1 ? brand.outlets[0].id : "")}
+      consent={consentText(brand.name)}
     />
   );
 }
